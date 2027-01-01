@@ -1,0 +1,2471 @@
+{
+  "schema": "eshia.content/v1",
+  "slug": "faryad-dadkhahi-khutba-fadak",
+  "language": "es",
+  "direction": "ltr",
+  "source_language": "fa",
+  "translated_from": "fa",
+  "source_files": [
+    "tarid-faryad-dadkhahi-khutba-fadak.json"
+  ],
+  "stats": {
+    "chapters": 47,
+    "blocks": 459
+  },
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "1- Introducción: ¿Dónde está Fadak?",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20250",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "¿Dónde está Fadak...?"
+        },
+        {
+          "type": "p",
+          "text": "Fadak es el nombre de una de las aldeas prósperas y fértiles situadas al este de Jaybar, y se encuentra aproximadamente a 165 kilómetros de Medina.(1)",
+          "footnotes": [
+            {
+              "ref": "1",
+              "text": "Yāqūt al-Ḥamawī, Muʿjam al-buldān: vol. 5, p. 417."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "¿Cómo llegó Fadak a manos del Noble Profeta (paz y bendiciones sobre él y los suyos)?"
+        },
+        {
+          "type": "p",
+          "text": "En el séptimo año de la Hégira, las fortalezas de Jaybar, que era una región habitada por judíos, fueron conquistadas una tras otra, y el poder central judío se desmoronó."
+        },
+        {
+          "type": "p",
+          "text": "Los habitantes de la región de Fadak se rindieron y se comprometieron ante el Noble Profeta (paz y bendiciones sobre él y los suyos) a cederle la mitad de sus tierras y huertos, conservando la otra mitad para sí mismos."
+        },
+        {
+          "type": "p",
+          "text": "Además, se hicieron cargo del cultivo de la parte correspondiente al Profeta, a cambio de recibir una remuneración por ello."
+        },
+        {
+          "type": "p",
+          "text": "¿Por qué razón Fadak pasó a la señora Fátima (paz sea sobre ella) como herencia...?"
+        },
+        {
+          "type": "p",
+          "text": "Las tierras que caían en manos de los musulmanes sin asalto militar y mediante un acuerdo pacífico pertenecían personalmente al Mensajero de Dios (paz y bendiciones sobre él y los suyos), y los musulmanes no tenían en ellas ningún derecho. Fadak también cayó en manos de los musulmanes de este modo y, según lo dicho por historiadores como al-Tabari: «Fadak era propiedad exclusiva del Profeta de Dios (paz y bendiciones sobre él y los suyos), pues los musulmanes no la conquistaron con caballería ni con infantería». (2)",
+          "footnotes": [
+            {
+              "ref": "2",
+              "text": "Historia de al-Tabari: vol. 2, p. 302."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "En definitiva, ¿qué fue de Fadak...?"
+        },
+        {
+          "type": "p",
+          "text": "Cuando descendió el versículo «Y da a los parientes lo que les corresponde...» (sura al-Isrāʾ: versículo 26), el Profeta del Islam llamó a su hija Fátima (paz sea sobre ella) y le otorgó Fadak.(3)",
+          "footnotes": [
+            {
+              "ref": "3",
+              "text": "Majmaʿ al-bayān: vol. 3, p. 411."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch-002",
+      "title": "2- Texto y traducción del sermón (1): Camino hacia la mezquita",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20272",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cuando Abū Bakr se decidió a negar a Fátima (paz sea sobre ella) Fadak, a destituir a su administrador y esto llegó a conocimiento de ella, se echó el velo sobre la cabeza, se cubrió con su manto y se dirigió, acompañada de un grupo de sus sirvientas y de las mujeres de su pueblo, arrastrando su vestido, de modo que sus faldas barrían el suelo, con un andar que en nada difería del andar del Mensajero de Dios (paz y bendiciones sobre él y los suyos), hasta que entró ante Abū Bakr en la mezquita, mientras él se hallaba en medio de una concurrencia de los Muhāŷirūn, los Anṣār y otros. Entonces se tendió un velo entre ella y la gente, y ella se sentó."
+        },
+        {
+          "type": "p",
+          "text": "ثُمَّ أَنَّتْ أَنَّةً ارْتَجَّتْ لَهَا الْقُلُوبُ وَ ذَرَفَتْ لَهَا الْعُيُونُ وَ اَجْهَشَ الْقَوْمُ لَها بِالْبُكاءِ وَ النَّحِيبِ، فَارْتَجَّ الْمَجْلِسُ... ثُمَّ اَمْهَلَتْ هُنَيَّةً حَتّى اِذا سَكَنَ نَشِيجُ الْقَوْمِ وَ هَدَأَتْ فَوْرَتُهُمْ، اِفْتَتَحَتِ الْكَلامَ بِحَمْدِ اللّهِ وَ الثَّناءِ عَلَيْهِ وَ الصَّلاةِ عَلى رَسُولِهِ، فَعادَ الْقَوْمُ فى بُكائِهِمْ، فَلَمّا اَمْسَكُوا عادَتْ (عليها السلام) فى كَلامِها فَقالَتْ:",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Entonces, cuando Abū Bakr (que la maldición de Dios sea sobre él) tomó la decisión definitiva de arrebatar Fadak de las manos de Fāṭima (paz sea sobre ella), expulsó de Fadak al representante de ella.",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "La noticia llegó a ella. Se colocó el velo sobre la cabeza, se cubrió por completo y se puso en marcha entre sus sirvientas y sus parientes. Sus ropas se arrastraban por el suelo y se enredaban bajo sus pies. Su manera de caminar no difería en nada de la del Profeta (paz y bendiciones sobre él y los suyos) y la traía a la memoria."
+        },
+        {
+          "type": "p",
+          "text": "Entró en la mezquita ante Abū Bakr, que estaba sentado con muchos de los muhāŷirūn y los anṣār y otras gentes."
+        },
+        {
+          "type": "p",
+          "text": "Entonces se tendió una cortina entre la gente y ella. Ella se sentó y dejó escapar un suspiro desgarrador ante el cual los corazones se estremecieron, las lágrimas se derramaron, se alzaron de entre la gente voces de llanto y lamento, y la asamblea se agitó."
+        },
+        {
+          "type": "p",
+          "text": "Luego aguardó un momento hasta que la gente se calmó y cesó en su arrebato. Entonces comenzó su discurso con la alabanza y la glorificación de Dios y la oración por el Profeta (paz y bendiciones sobre él y los suyos). La gente volvió de nuevo al llanto."
+        },
+        {
+          "type": "p",
+          "text": "En cuanto cesaron de llorar, comenzó su discurso por segunda vez y dijo así:..."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Shukūh-i Yās, Sayyid Ḥusayn Ḥusaynī: pp. 2-4."
+        }
+      ]
+    },
+    {
+      "id": "ch-003",
+      "title": "3- Texto y traducción del sermón (2): Alabanza y gratitud a Dios",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20299",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Comienzo con la alabanza de Aquel que es el más digno de alabanza, de generosidad y de gloria. Alabanza a Dios por lo que ha concedido, a Él el agradecimiento por lo que ha inspirado, y la glorificación por lo que ha anticipado: por los beneficios universales con los que comenzó, por los dones abundantes que prodigó y por los favores bondadosos que dispensó."
+        },
+        {
+          "type": "p",
+          "text": "Lo alabo con alabanzas cuyo número es demasiado grande para ser contado, cuya duración escapa a toda retribución, cuya eternidad supera toda comprensión. Él ha exhortado a las gentes a acrecentarlas mediante el agradecimiento por su continuidad, ha humillado a la creación con su descenso, ha merecido la alabanza de las criaturas por su prodigalidad y ha llamado, mediante la exhortación, a otras semejantes."
+        },
+        {
+          "type": "p",
+          "text": "Y doy testimonio de que no hay más dios que Dios, Único, sin asociado, palabra cuya interpretación ha hecho la sinceridad, cuya conexión ha depositado en los corazones y cuya inteligibilidad ha hecho manifiesta en el pensamiento."
+        },
+        {
+          "type": "p",
+          "text": "Aquel cuya visión es imposible para las miradas, cuya descripción para las lenguas y cuya comprensión para las imaginaciones. Creó las cosas sin que antes de ellas existiera cosa alguna, y las hizo surgir sin imitar modelos a los que asemejarse."
+        },
+        {
+          "type": "p",
+          "text": "كَوَّنَها بِقُدْرَتِهِ، وَ ذَرَأَها بِمَشِيَّتِهِ، مِنْ غَيْرِ حاجَةٍ مِنْهُ اِلى تَكْوِينِها، وَ لا فائِدَةٍ لَهُ فى تَصْوِيرِها، اِلاَّ تَثْبِيتاً لِحِكْمَتِهِ، وَ تَنْبِيهاً عَلى طاعَتِهِ، وَ اِظْهاراً لِقُدْرَتِهِ، وَ دَلالَةً عَلى رُبُوبِيَّتِهِ وَ تَعَبُّداً لِبَرِيَّتِهِ، وَ اِعْزازاً لِدَعْوَتِهِ. ثُمَّ جَعَلَ الثَّوابَ عَلى طاعَتِهِ وَ وَضَعَ الْعِقابَ عَلى مَعْصِيَتِهِ، ذِيادَةً لِعِبادِهِ عَنْ نَقِمَتِهِ، وَ حِياشَةً لَهُمْ اِلى جَنَّتِهِ.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Comienzo mi discurso con la alabanza de Dios. La alabanza de Aquel que es el más digno de gratitud, de generosidad y de grandeza. Toda alabanza y todo agradecimiento pertenecen en exclusiva al Señor de la bondad y de la inspiración.",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "Lo glorifico por los dones pasados y universales, por las bondades derramadas y por los favores continuos; por favores innumerables que no caben en el agradecimiento y cuyos límites la percepción y el entendimiento humanos no pueden abarcar. Él es Dios, Quien ha llamado a las gentes al agradecimiento para la continuidad de Sus bondades, las ha inducido a la humildad por la abundancia de Sus consuelos y las ha invitado a solicitar de nuevo Sus favores para concederlos aún más y en mayor medida. Y doy testimonio de que no hay más señor que Dios, Único, que no tiene asociado; [lā ilāha illā Allāh] es una palabra cuya realización y encarnación exterior Dios ha hecho consistir en la sinceridad de las gentes, y ha depositado en los corazones aquello de ella [lā ilāha illā Allāh] que es susceptible de ser recibido [el monoteísmo innato]. De [el monoteísmo], ha hecho manifiesto en los pensamientos lo que es inteligible."
+        },
+        {
+          "type": "p",
+          "text": "Un Señor a Quien los ojos no tienen poder de ver, las lenguas no son capaces de describir y los pensamientos no tienen capacidad de abarcar. Solo Él creó las cosas sin materia previa y las hizo aparecer sin diseño ni plan alguno."
+        },
+        {
+          "type": "p",
+          "text": "Así, dio existencia a las cosas únicamente por Su poder y las hizo aparecer por Su voluntad. Él, que no tenía necesidad de crear la existencia y que no obtiene beneficio alguno en darles forma, sino mostrar Su sabiduría, despertar a las criaturas a la obediencia, manifestar Su poder, guiar a los hombres hacia Su señorío, instaurar la servidumbre en las criaturas y dar fuerza y esplendor a Su llamado entre los siervos. Luego, para conducirlos hacia el Paraíso y Su obediencia, ha dispuesto la recompensa, y para apartarlos del Infierno y de la desobediencia a Su mandato, el castigo."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Shokuh-e Yas, Seyyed Hossein Hosseini: pp. 4-8."
+        }
+      ]
+    },
+    {
+      "id": "ch-004",
+      "title": "4- Texto y traducción del sermón (3): Testimonio de la profecía",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20323",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Y doy testimonio de que mi padre, Muhammad (paz y bendiciones sobre él y los suyos), es Su siervo y Su Mensajero; lo eligió antes de crearlo, lo escogió antes de enviarlo y lo nombró antes de seleccionarlo..."
+        },
+        {
+          "type": "p",
+          "text": "Cuando las criaturas estaban ocultas en lo oculto, resguardadas tras los velos de los terrores y unidas al confín de la nada, por el conocimiento de Dios (el Altísimo) de los desenlaces de los asuntos, Su dominio de los acontecimientos de los tiempos y Su conocimiento de los lugares de lo decretado."
+        },
+        {
+          "type": "p",
+          "text": "Dios lo envió para completar Su mandato, con la firme determinación de ejecutar Su juicio y llevar a cabo Sus decretos ineludibles. Vio entonces a las naciones divididas en sus religiones, aferradas a sus fuegos, adoradoras de sus ídolos, negadoras de Dios a pesar de conocerlo."
+        },
+        {
+          "type": "p",
+          "text": "Así, Dios iluminó por medio de mi padre, Muhammad (paz y bendiciones sobre él y los suyos), sus tinieblas, disipó las angustias de los corazones, despejó la ceguera de las miradas y las aflicciones de las almas..."
+        },
+        {
+          "type": "p",
+          "text": "Y se levantó entre la gente con la guía, los salvó del extravío, los hizo ver tras la ceguera, los condujo a la religión recta y los llamó al camino derecho."
+        },
+        {
+          "type": "p",
+          "text": "Luego Dios (Poderoso y Majestuoso) lo tomó hacia Sí, con una toma de ternura, misericordia y elección, por deseo de liberar a Muhammad (paz y bendiciones sobre él y los suyos) de la fatiga de esta morada, aliviado de la carga de los pesos, acompañado por los ángeles justos, bajo la complacencia del Señor Perdonador y en la vecindad del Rey Poderoso."
+        },
+        {
+          "type": "p",
+          "text": "Que Dios bendiga a mi padre, Su Profeta, Su depositario de la revelación, Su elegido, Su preferido entre la creación y Su complacido."
+        },
+        {
+          "type": "p",
+          "text": "Sobre él sean la oración y la paz, y la misericordia de Dios y Sus bendiciones."
+        },
+        {
+          "type": "p",
+          "text": "Y doy testimonio de que mi padre, Muhammad (paz y bendiciones sobre él y los suyos), es Su siervo y Su Mensajero. Aquel a quien eligió antes de la creación, escogió antes de la misión profética y nombró antes de la selección."
+        },
+        {
+          "type": "p",
+          "text": "Y esta elección tuvo lugar cuando las criaturas estaban ocultas en la morada de lo oculto, resguardadas tras los velos terroríficos y unidas al último muro de la nada; pues Dios (el Altísimo) conoce los desenlaces de los asuntos, domina los acontecimientos hasta el fin sin fin y conoce lo posible y lo decretado."
+        },
+        {
+          "type": "p",
+          "text": "Dios lo envió para completar Su mandato, ejecutar Su juicio y llevar a cabo Su decreto ineludible. Entonces el Mensajero de Dios vio a las naciones dispersas en sus religiones, pues giraban en torno al fuego [de la asociación], adoraban ídolos y, a pesar del conocimiento [innato], negaban a Dios."
+        },
+        {
+          "type": "p",
+          "text": "Por ello, Dios, por medio de mi padre Muhammad (paz y bendiciones sobre él y los suyos), disipó las tinieblas de la asociación y las confusiones de los corazones, apartó los velos oscuros de los ojos y los iluminó, y levantó de las almas las nubes sombrías de la ignorancia."
+        },
+        {
+          "type": "p",
+          "text": "Se levantó entre la gente para guiarlos, los salvó del descuido y del extravío, los condujo de la ceguera a la visión clara, los orientó hacia la religión firme y los llamó al camino llano y recto."
+        },
+        {
+          "type": "p",
+          "text": "Luego Dios (Poderoso y Majestuoso) lo tomó hacia Sí con Su ternura, misericordia y elección, por deseo de librar a Muhammad (paz y bendiciones sobre él y los suyos) de la fatiga de esta morada y de quitar de sus hombros la carga y las durezas de la profecía. Así lo tomó y lo llevó al otro mundo, acompañado de los ángeles justos, bajo la complacencia del Señor Perdonador y en la vecindad del Rey Poderoso. Que la bendición de Dios sea sobre mi padre, Su Profeta, Su depositario de la revelación, Su elegido, Su preferido entre las criaturas y Su complacido."
+        },
+        {
+          "type": "p",
+          "text": "¡Sobre él sean la oración y la paz, y la misericordia de Dios y Sus bendiciones!"
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Shokuh-e Yas, Seyyed Hossein Hosseini: pp. 8-12."
+        }
+      ]
+    },
+    {
+      "id": "ch-005",
+      "title": "5- Texto y traducción del sermón (4): Discurso a los Muhajirun y los Ansar",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20343",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Luego (paz sea sobre ella) se volvió hacia la gente de la asamblea y dijo a todos los emigrantes y los auxiliares: Y vosotros, siervos de Dios, sois los depositarios de Su mandato y Su prohibición, los portadores de Su religión y Su revelación, los custodios de Dios sobre vosotros mismos y Sus mensajeros ante las naciones que os rodean, el garante de un derecho de Dios entre vosotros y de un pacto que Él os ha presentado."
+        },
+        {
+          "type": "p",
+          "text": "Y nosotros somos el resto que Él ha dejado como sucesores sobre vosotros; y con nosotros está el Libro de Dios que habla, y el Sagrado Corán veraz, y la luz resplandeciente, y el fulgor luminoso, cuyas evidencias son claras, cuyos misterios son signos desvelados, y cuya prueba en nosotros manifiesta sus apariencias; su escucha es continua para la creación, y sus seguidores son envidiados por él..."
+        },
+        {
+          "type": "p",
+          "text": "قائِدٌ اِلَى الرِّضْوانِ اتِّباعُهُ، مُؤَدٍّ اِلَى النَّجاةِ اسْتِماعُهُ، فِيهِ تِبْيانُ حُجَجِ اللّهِ الْمُنَوَّرَةِ، وَ مَواعِظُهُ الْمُكَرَّرَةُ، وَ عَزَائِمُهُ الْمُفَسَّرَةُ، وَ مَحارِمُهُ الْمُحَذَّرَةُ، وَ اَحْكامُهُ الْكافِيَةُ، وَ بَيِّناتُهُ الْجالِيَةُ، وَ جُمَلُهُ الشّافِيَةُ، وَ فَضائِلُهُ الْمَنْدُوبَةُ، وَ رُخَصُهُ الْمَوْهُوبَةُ، وَ رَحْمَتُهُ الْمَرْجُوَّةٌ وَ شَرائِعُهُ الْمَكْتُوبَةُ.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Entonces él dirigió su atención a la gente y, dirigiéndose a todos los muhāyirūn y los anṣār, dijo: Y vosotros sois siervos de Dios y estandartes alzados del mandato y la prohibición de Dios, y portadores de Su religión y de Su revelación, depositarios de parte de Dios para vuestro pueblo y transmisores a las comunidades que os rodean.",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "El guía hacia la verdad de parte de Dios [el Imán, Amir al-Mu'minin (paz sea sobre él)] está entre vosotros; él es un pacto de tiempos pasados con vosotros."
+        },
+        {
+          "type": "p",
+          "text": "Y ahora nosotros somos los vestigios de Dios entre vosotros; con nosotros está Su Libro elocuente y el Sagrado Corán veraz, la luz abarcadora y el resplandor radiante; sus perspectivas son manifiestas y sus signos esclarecen lo oculto; es una prueba entre nosotros que se muestra a las criaturas. La posibilidad de escucharlo es llana y constante. Los demás sienten envidia y anhelo por sus seguidores."
+        },
+        {
+          "type": "p",
+          "text": "Seguirlo guía hacia el beneplácito. Quien le presta oído atento, encuentra la salvación. En ese Libro están las pruebas firmes y luminosas de Dios; sus amonestaciones son continuas, sus preceptos [obligaciones] manifiestos, sus ilícitos [prohibiciones] vedados, y sus disposiciones suficientes y eficaces. Sus pruebas son evidentes y claras, sus mandatos son curativos, sus virtudes son atractivas y cautivadoras, sus concesiones están al alcance, su misericordia es esperanzadora y sus caminos están definidos y trazados."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Shukūh-e Yās, Sayyed Ḥoseyn Ḥoseynī: p. 14 - 16."
+        }
+      ]
+    },
+    {
+      "id": "ch-006",
+      "title": "6- Texto y traducción del sermón (5): Filosofía de las leyes divinas",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20358",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dios prescribió la fe como purificación para vosotros del politeísmo, la oración como alejamiento para vosotros de la soberbia, la limosna legal como purificación del alma y aumento en el sustento, el ayuno como afirmación de la sinceridad, la peregrinación como edificación de la religión, revivificación de las tradiciones y proclamación de la ley, y la justicia divina como armonización de los corazones."
+        },
+        {
+          "type": "p",
+          "text": "Y para afianzar la religión; y la obediencia a nosotros, la Gente de la Casa, como orden para la comunidad; y nuestro Imamato como seguridad frente a la división; y la yihad como honor para el Islam; y la paciencia como ayuda para merecer la recompensa; y el ordenar el bien como beneficio para el común; y el prohibir el mal como purificación de la religión; y la bondad hacia los padres como preservación contra la ira; y el mantenimiento de los lazos de parentesco como prolongación de la vida y aumento del número; y la ley del talión como preservación de la sangre; y el cumplimiento de los votos como exposición al perdón; y la medida exacta en pesos y medidas como corrección del fraude; y la prohibición de beber vino como purificación de la impureza; y el evitar la calumnia contra las mujeres castas como velo contra la maldición; y el apartarse del robo como afirmación de la castidad; y la abstención de consumir el bien del huérfano y de apropiárselo como refugio contra la injusticia; y la prohibición de la fornicación como preservación del aborrecimiento; y la justicia divina en los juicios como sosiego para los súbditos; y el abandono de la tiranía en el gobierno como confirmación de la amenaza; y Dios prohibió la asociación como sinceridad hacia Él en la señoría."
+        },
+        {
+          "type": "p",
+          "text": "Así pues: «Temed a Dios como debe ser temido y no muráis sino siendo musulmanes», y no volváis la espalda huyendo, y obedecedle en lo que os ha ordenado y absteneos de lo que os ha prohibido, y seguid el conocimiento y aferraos a él, pues «en verdad, de entre Sus siervos, solo los sabios temen a Dios»."
+        },
+        {
+          "type": "p",
+          "text": "فَاحْمَدُوا اللّهَ الَّذِى بِعَظَمَتِهِ وَ نُورِهِ ابْتَغى مَنْ فِى السَّماواتِ وَ مَنْ فِى الْأَرْضِ اِلَيْهِ الْوَسِيلَةَ، فَنَحْنُ وَسِيلَتُهُ فى خَلْقِهِ، وَ نَحْنُ آلُ رَسُولِهِ، وَ نَحْنُ خاصَّتُهُ وَ مَحَلُّ قُدْسِهِ، وَ نَحْنُ حُجَّةُ غَيْبِهِ وَ وَرَثَةُ اَنْبِيائِهِ.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Después de ello, Dios prescribió para vosotros la fe para purificaros de la asociación [idolátrica], y la oración para libraros de la soberbia y la vanidad, y la limosna legal (zakāt) para purificar vuestras almas y aumentar vuestro sustento, y el ayuno para consolidar la sinceridad, y la peregrinación (ḥaŷŷ) para fortalecer la religión y revivir las tradiciones (sunan), y la proclamación pública de la ley [del islam] y la justicia para armonizar los corazones y afianzar la religión, y la obediencia a nosotros, los Ahl al-Bayt (la Familia del Profeta), como causa de la cohesión de la comunidad.",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "Nos prescribió nuestro liderazgo (imāma) como seguridad frente a la dispersión, y la lucha en el camino de Dios (ŷihād) como gloria y grandeza del islam, y la paciencia como instrumento para alcanzar la recompensa."
+        },
+        {
+          "type": "p",
+          "text": "Asimismo, ordenó el ordenar el bien como beneficio para los hombres, y el prohibir el mal como causa de alejar a la religión de las deficiencias, y la bondad hacia el padre y la madre como escudo contra el descontento de Dios, y la atención a los parientes consanguíneos como medio para la prolongación de la vida y el aumento del número de los hombres."
+        },
+        {
+          "type": "p",
+          "text": "Legisló la represalia legal (qiṣāṣ) para la protección de las vidas, y el cumplimiento de los votos como medio de perdón, y la medida cabal y exacta de las medidas y las balanzas para impedir la merma de los bienes."
+        },
+        {
+          "type": "p",
+          "text": "Declaró ilícito el consumo de vino como causa de alejamiento de la impureza, y la abstención de la calumnia injusta contra las mujeres castas como muralla contra la expulsión y la maldición, y la abstención del robo como causa de pureza y castidad, y ordenó la piedad y la abstención de disponer de los bienes de los huérfanos y de consumirlos como medio para alejarse de la injusticia y la opresión."
+        },
+        {
+          "type": "p",
+          "text": "Prohibió la fornicación (zinā) como muralla contra la incursión de la ira divina, y prescribió la justicia en los juicios como causa de concordia entre los hombres y los súbditos, y el abandono de la injusticia en el fallo del juez como medio para afirmar la existencia del castigo y del Infierno, y os apartó de la asociación [de otros con Dios] para la sinceridad en la adoración del Señor."
+        },
+        {
+          "type": "p",
+          "text": "¡Atención! «Temed a Dios como Él debe ser temido y no muráis sino en estado de sumisión [al islam] (Sura Āl ʿImrān: versículo 102)», y no os apartéis del mandato divino, y obedeced a Dios y absteneos de aquello que ha prohibido, y seguid Su ciencia y aferraos a ella, «pues, de entre Sus siervos, solo los sabios temen a Dios (Sura Fāṭir: versículo 28)». Así pues, glorificad ahora a Dios, Aquel por cuya grandeza y cuya luz los habitantes de los cielos y de la tierra buscan un medio de acercamiento en la adoración; y ciertamente nosotros somos Su medio de acercamiento entre las criaturas, y nosotros somos la familia de Su Mensajero y Sus elegidos, y el lugar de Su santidad y Su prueba y Su argumento oculto, y los herederos de Sus profetas."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Shukūh-e Yās, de Sayyid Ḥusayn Ḥusaynī: pp. 16-20."
+        }
+      ]
+    },
+    {
+      "id": "ch-007",
+      "title": "7- Texto y traducción del sermón (6): Presentación: Yo soy Fátima",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20384",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ثُمَّ قالَتْ (عليها السلام): اَيُّهَا النّاسُ! اِعْلَمُوا اَنِّى فاطِمَةُ وَ أَبِى مُحَمَّدٌ (صلى الله عليه و آله) رَسُولُ رَبِّكُمْ وَ خاتَمُ اَنْبِيائِكُمْ! اَقُولُها عَوْداً عَلى بَدْءٍ، وَ لا اَقُولُ ما اَقُولُ غَلَطاً، وَ لا اَفْعَلُ ما اَفْعَلُ شَطَطاً وَ ما اَنَا مِنَ الْكاذِبِينَ. فَاسْمَعُوا اِلَىَّ بِاَسْماعٍ واعِيَةٍ وَ قُلُوبٍ راعِيَةٍ.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Luego dijo: ¡Atención, hombres! Sabed que yo soy Fāṭima (paz sea sobre ella) y que mi padre es Muḥammad (paz y bendiciones sobre él y los suyos), el enviado de vuestro Señor y el último de los portadores del mensaje.",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "Estas palabras las digo y las repito muchas veces, y no hablo al azar, ni en mi obrar me excedo, y no soy de los falsarios."
+        },
+        {
+          "type": "p",
+          "text": "¡Atención! Prestad oído a mis palabras y guardadlas con oídos que retengan y corazones que custodien."
+        },
+        {
+          "type": "p",
+          "text": "Luego dijo (paz sea sobre ella): «En el nombre de Dios, el Misericordioso, el Compasivo». «Ciertamente ha venido a vosotros un Mensajero de entre vosotros mismos; le es penoso lo que os aflige, se desvela por vosotros, y es benigno y misericordioso con los creyentes (sura al-Tawba)»."
+        },
+        {
+          "type": "p",
+          "text": "Si lo atribuís y lo reconocéis, lo hallaréis como mi padre, no como el de vuestras mujeres, y como el hermano del hijo de mi tío paterno, no como el de vuestros hombres. ¡Y qué excelente es aquel a quien se le atribuye!"
+        },
+        {
+          "type": "p",
+          "text": "Así transmitió el Mensaje, proclamándolo abiertamente con la advertencia, apartándose de la senda de los politeístas, desviándose de su norma, quebrando sus espaldas, tomándolos por las gargantas y llamando hacia el camino de su Señor «con sabiduría y buena exhortación»; destrozaba los ídolos y golpeaba las cabezas, hasta que la multitud fue derrotada y volvió la espalda; hasta que la noche se desgarró dejando aparecer su aurora y la verdad resplandeció en su pureza; hasta que habló el jefe de la religión, se calmó el hervor de la incredulidad, enmudecieron las gargantas de los demonios y se desplomó la impostura de la hipocresía."
+        },
+        {
+          "type": "p",
+          "text": "Luego Fátima (paz sea sobre ella) dijo: «En el nombre de Dios, el todo Clemente, el todo Misericordioso» (sura Al-Fátiha: versículo 1)."
+        },
+        {
+          "type": "p",
+          "text": "«Ciertamente ha venido a vosotros un Mensajero de entre vosotros mismos; le resulta penoso vuestro sufrimiento, se desvela por vuestra guía y es, con los creyentes, sumamente compasivo y misericordioso» (sura At-Tawba: versículo 128)."
+        },
+        {
+          "type": "p",
+          "text": "Si consideráis su linaje y lo reconocéis, veréis que es mi padre, y no el padre de vuestras mujeres; y el hermano del hijo de mi tío, y no el de vuestros hombres. ¡Y qué glorioso es este parentesco!"
+        },
+        {
+          "type": "p",
+          "text": "Él cumplió su misión con voz resonante y con la advertencia; apartado del modo de los politeístas, con el rostro vuelto de su tradición y quebrantador de su fuerza central. Les apretó la garganta y «con sabiduría y buena exhortación (sura an-Nahl: versículo 125)» llamó al camino de su Señor. Destruía los ídolos, hacía caer al suelo las cabezas de los rebeldes y dispersaba su congregación, hasta tal punto que ellos se retiraron de la escena dándole la espalda. Hasta que se rasgó el manto de la noche y apareció la aurora del alba, se levantó el velo del rostro puro de la Verdad, el guía de la religión se sostuvo en su palabra, el fuego de la incredulidad se apagó, las vanas palabras de Satanás se aquietaron y perecieron los hombres viles de los hipócritas."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Shokuh-e Yas, Seyyed Hosein Hoseini: pp. 24-22."
+        }
+      ]
+    },
+    {
+      "id": "ch-008",
+      "title": "8- Texto y traducción del sermón (7): Liberación de la incredulidad y la hipocresía",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20397",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "وَ انْحَلَّتْ عُقَدُ الْكُفْرِ وَ الشِّقاقِ، وَ فُهْتُمْ بِكَلِمَةِ الاِْخْلاصِ، فى نَفَرٍ مِنَ الْبِيضِ الْخِماصِ. «وَ كُنْتُمْ عَلى شَفا حُفْرَةٍ مِنَ النّارِ فَاَنْقَذَكُمْ مِنْها»، نَبِيُّهُ، تَعْبُدُونَ الْأَصْنامَ وَ تَسْتَقْسِمُونَ بِالاَْزْلامِ، مُذْقَةَ الشّارِبِ، وَ نُهْزَةَ الطّامِعِ، وَ قَبْسَةَ الْعَجْلانِ، وَ مَوْطِئَ الاَْقْدامِ. تَشْرَبُونَ الطَّرْقَ وَ تَقْتاتُونَ الْقِدَّ، اَذِلَّةً خاشِعِينَ، «تَخافُونَ اَنْ يَتَخَطَّفَكُمُ النّاسُ» مِنْ حَوْلِكُمْ.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Y se desató el nudo de la incredulidad y la enemistad, y vosotros, en medio de los hombres, con el rostro deshonrado y el vientre vacío [de castidad y pureza], pronunciasteis la palabra de la sinceridad [no hay dios sino Dios]. «Y estabais entonces al borde de un abismo de fuego, y el Mensajero de Dios os libró de aquel peligro (sura Al-Imrán: versículo 103)».",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "Vosotros erais quienes adoraban ídolos y buscaban el sustento en el juego de azar. En la abyección y el agotamiento erais el pequeño sorbo de todo bebedor, el bocado de presa de todo codicioso, la chispa de todo apresurado y pisoteados bajo los pasos."
+        },
+        {
+          "type": "p",
+          "text": "Vuestra agua para beber era pútrida y vuestro alimento eran pieles de animales muertos. Eráis despreciados y rechazados, y «temíais que los hombres de alrededor os arrebataran (sura Al-Anfal: versículo 26)»."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hosein Hoseini, Shokuh-e Yas: página 26."
+        }
+      ]
+    },
+    {
+      "id": "ch-009",
+      "title": "9- Texto y traducción del sermón (8): La lucha del Profeta y de Alí",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20413",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Entonces Dios, Bendito y (el Altísimo), os salvó por medio de Su Profeta Muhammad (paz y bendiciones sobre él y los suyos), después de la aflicción y la penuria, y después de que hubieseis sido probados por los hombres feroces, los lobos de los árabes y los rebeldes de la Gente del Libro. «Cada vez que encendían un fuego para la guerra, Dios lo apagaba»; o bien surgía un cuerno de la desviación, o bien se abría una boca de los politeístas, y él arrojaba en sus fauces a su hermano Alí, quien no retrocedía hasta pisotear su oído con la planta de su pie y extinguir su llama con el filo de su espada, agotado y perseverante en la causa de Dios, esforzado en el mandato de Dios, cercano al Mensajero de Dios, señor entre los amigos de Dios, diligente, sincero, noble y laborioso, a quien no afectaba en la causa de Dios «la censura de censurador alguno»."
+        },
+        {
+          "type": "p",
+          "text": "وَ اَنْتُمْ فى بُلَهْنِيَةٍ وادِعُونَ آمِنُونَ فَرِحُونَ، وَ فى رَفاهِيَّةٍ مِنَ الْعَيْشِ فَكِهُونَ، تَأْكُلُونَ الْعَفْوَ وَ تَشْرَبُونَ الصَّفْوَ، تَتَرَبَّصُونَ بِنَا الدَّوائِرَ، وَ تَتَوَكَّفُونَ الاَْخْبارَ، وَ تَنْكِصُونَ عِنْدَ النِّزالِ، وَ تَفِرُّونَ عِنْدَ الْقِتالِ.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Entonces Dios, Bendito y (el Altísimo), os salvó por medio de Su Profeta, Muhammad (paz y bendiciones sobre él y los suyos), [del politeísmo, la idolatría y la ignorancia], después de tales y cuales tribulaciones [diversas dificultades] y después de haber sido afligidos por los campeones feroces, los de naturaleza depredadora entre los árabes y los rebeldes de la Gente del Libro.",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "«Cada vez que encendían un fuego para la guerra, Dios lo apagaba (sura Al-Má’ida: versículo 64)»; y cada vez que se alzaba con ostentación un cuerno de la desviación o los politeístas abrían la boca para decir desatinos, él arrojaba en las llamas de su fuego a su hermano «Alí (paz sea sobre él)», y este no cejaba hasta que los pisoteaba con su [poderoso] pie y apagaba las llamas del fuego con el filo de su espada."
+        },
+        {
+          "type": "p",
+          "text": "Él ['Alí] se sometía siempre a las durezas en el cumplimiento del mandato de Dios, y era firme y diligente; cercano e íntimo con el Mensajero de Dios (paz y bendiciones sobre él y los suyos), señor de Sus amigos, resuelto, bienintencionado, esforzado y paciente, y «en el camino de Dios no le afectaba la censura de los censuradores (sura al-Ma'ida: versículo 54)»."
+        },
+        {
+          "type": "p",
+          "text": "[Mientras tanto,] vosotros vivíais en holgura y bienestar, tranquilos en alegría, comodidad y placidez; comíais alimentos selectos y bebíais agua pura y clara, aguardabais para nosotros [los Ahl al-Bayt (la Familia del Profeta) (paz sea sobre ellos)] los reveses de los acontecimientos y, anhelando oír noticias duras, retrocedíais en las guerras y huíais de las matanzas y los combates."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hosein Hoseini, Shokuh-e Yas: pp. 26-28."
+        }
+      ]
+    },
+    {
+      "id": "ch-010",
+      "title": "10- Texto y traducción del sermón (9): Aparición de la hipocresía tras su partida",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20427",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cuando Dios eligió para Su Profeta la morada de Sus profetas y el refugio de Sus elegidos, y cumplió respecto a él lo que le había prometido, apareció entre vosotros la espina de la hipocresía, se desgastó el manto de la religión, se envejeció su vestidura, se debilitó su osamenta, pereció su podredumbre, habló el rencoroso de los descarriados, emergió el innoble de los más despreciables y bramó el camello semental de los falsarios. Así irrumpió en vuestros campos y el Satanás asomó su cabeza desde su madriguera, llamándoos; os llamó y os encontró prestos a responder a su llamado y atentos a su engaño."
+        },
+        {
+          "type": "p",
+          "text": "ثُمَّ اسْتَنْهَضَكُمْ فَوَجَدَكُمْ ناهِضِينَ خِفافاً، وَ اَحْمَشَكُمْ فَأَلْفاكُمْ غِضاباً، فَوَسَمْتُمْ غَيْرَ إِبِلِكُمْ وَ اَوْرَدْتُمُوها غَيْرَ شِرْبِكُمْ. هذا وَ الْعَهْدُ قَرِيبٌ وَ الْكَلْمُ رَحِيبٌ وَ الْجُرْحُ لَمّا يَنْدَمِلْ وَ الرَّسُولُ لَمّا يُقْبَرْ.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Así, cuando Dios eligió para Su Mensajero la morada de los profetas y el lugar de Sus elegidos, y completó respecto a él Sus promesas, apareció entre vosotros la espina de la hipocresía, el manto de la religión se tornó viejo, su vestidura se desgastó, su osamenta se debilitó y aflojó, y su podredumbre pereció.",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "Entonces"
+        },
+        {
+          "type": "p",
+          "text": "se alzó la ira reprimida de los descarriados"
+        },
+        {
+          "type": "p",
+          "text": "Y surgieron los dormidos innobles y sin valor,"
+        },
+        {
+          "type": "p",
+          "text": "y el camello no domado de los partidarios de la falsedad bramó y agitó la cola en los escenarios, y Satanás sacó la cabeza de su escondrijo y os gritó, y os vio responder a su llamada y os halló fascinados por su engaño."
+        },
+        {
+          "type": "p",
+          "text": "Luego os incitó al movimiento y os halló ligeros y de mente frívola; os provocó a la ira y os encontró coléricos, de modo que marcasteis a un camello que no era el vuestro [lo señalasteis] y lo llevasteis a un abrevadero ajeno."
+        },
+        {
+          "type": "p",
+          "text": "Todo esto ocurrió cuando aún no había transcurrido mucho tiempo, la herida de la separación del Profeta (paz y bendiciones sobre él y los suyos) era amplia y aún no había cicatrizado, y el cuerpo del Profeta (paz y bendiciones sobre él y los suyos) aún no había sido enterrado."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hosein Hoseini, Shokuh-e Yas: pp. 30 a 32."
+        }
+      ]
+    },
+    {
+      "id": "ch-011",
+      "title": "11- Texto y traducción del sermón (10): El pretexto del temor a la discordia",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20437",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "¿Acaso alegasteis el temor a la sedición? «¡Atención! Cayeron en la sedición, y ciertamente el Infierno rodeará a los incrédulos». ¡Lejos está eso de vosotros! ¿Cómo es posible y «cómo os desviáis»?! Y el Libro de Dios está ante vosotros: sus asuntos son manifiestos, sus preceptos resplandecientes, sus signos luminosos, sus advertencias evidentes y sus mandatos claros; pero lo habéis arrojado a vuestras espaldas."
+        },
+        {
+          "type": "p",
+          "text": "¿Es por aversión —¡ay de vosotros!— a él que lo hacéis, o es por otro que queréis juzgar? «¡Qué mal sustituto para los injustos!» «Y quien desee una religión distinta del islam, no le será aceptada, y en la otra vida estará entre los perdedores». Luego no tardasteis sino el tiempo necesario para que se calmara su agitación y se suavizaran sus riendas; entonces os pusisteis a avivar su brasa y a atizar su ascua."
+        },
+        {
+          "type": "p",
+          "text": "Y respondéis al clamor del Satanás descarriado, apagáis las luces de la religión manifiesta y descuidáis las normas del Profeta elegido (paz sea sobre él), bebiendo a sorbos en medio de la espuma."
+        },
+        {
+          "type": "p",
+          "text": "Y camináis contra su gente y su descendencia en la prosperidad y en la adversidad, mientras nosotros soportamos de vosotros algo semejante al corte de la navaja y a la punzada de la lanza en las entrañas."
+        },
+        {
+          "type": "p",
+          "text": "Ciertamente, realizasteis todo eso precipitadamente con el pretexto del temor a que estallara una sedición, siendo así que, según el dicho del Sagrado Corán, «¡Atención! Cayeron en la sedición, y ciertamente el Infierno rodeará a los incrédulos (sura al-Tawba: versículo 49)». ¡Lejos estaba eso de vosotros! ¿Cómo hicisteis tal cosa? ¿Por qué y «por qué camino de desviación os encamináis?! (sura al-An'am: versículo 95)»."
+        },
+        {
+          "type": "p",
+          "text": "Mientras que el Libro de Dios estaba ante vuestra vista: un Libro cuyos temas son claros, cuyos preceptos son resplandecientes, cuyos estandartes y signos son luminosos, cuyas advertencias son brillantes y cuyos mandatos son manifiestos. Pero vosotros lo arrojasteis a vuestras espaldas."
+        },
+        {
+          "type": "p",
+          "text": "¡Ay de vosotros! ¿Acaso huisteis del Sagrado Corán? ¿O establecisteis a otro como juez [en vuestros asuntos]?"
+        },
+        {
+          "type": "p",
+          "text": "«¡Qué mal sustituto para los injustos [que se oponen al Sagrado Corán]! (sura al-Kahf: versículo 50)»."
+        },
+        {
+          "type": "p",
+          "text": "«Y quien desee una religión distinta del islam, no le será aceptada, y en la otra vida estará entre los perdedores (sura Al 'Imran: versículo 85)»."
+        },
+        {
+          "type": "p",
+          "text": "Luego no tardasteis sino el tiempo necesario para que la montura del califato se calmara y sus riendas fueran tomadas. Entonces os pusisteis a avivar su fuego y a encender sus chispas."
+        },
+        {
+          "type": "p",
+          "text": "Y respondisteis al clamor de Satanás, el extraviador, y os levantasteis para apagar el fulgor de la religión y las prácticas del Profeta elegido (paz y bendiciones sobre él y los suyos), y procedisteis con astucia y engaño; como quien, con el pretexto de recoger la espuma sobre la leche, la va bebiendo sorbo a sorbo. Y contra los Ahl al-Bayt (la Familia del Profeta) y sus descendientes [del Profeta (paz y bendiciones sobre él y los suyos)] avanzasteis entre escondites, mientras nosotros soportábamos como quien tiene un puñal clavado en la garganta y una lanza hundida en el corazón."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hosein Hoseini, Shokuh-e Yas: pp. 32 a 34."
+        }
+      ]
+    },
+    {
+      "id": "ch-012",
+      "title": "12- Texto y traducción del sermón (11): Negación de la herencia de Ahl al-Bayt",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20452",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Y ahora vosotros pretendéis que no hay herencia para nosotros, los Ahl al-Bayt (la Familia del Profeta), ¡ni parte alguna! ¿Es acaso «el juicio de la Era de la Ignorancia» el que buscáis? «¿Y quién es mejor que Dios en juicio para un pueblo que tiene certeza?». ¿Acaso no lo sabéis? ¡Sí! Ya se os ha manifestado con la claridad del sol radiante que yo soy su hija."
+        },
+        {
+          "type": "p",
+          "text": "¡Oh comunidad de musulmanes! ¿Acaso se me arrebatará por la fuerza la herencia de mi padre?"
+        },
+        {
+          "type": "p",
+          "text": "يَابْنَ أَبِى‌قُحافَةَ! أَفِى كِتابِ اللّهِ اَنْ تَرِثَ اَباكَ وَ لا اَرِثَ أَبِى؟! لَقَدْ جِئْتَ «شَيْئاً فَرِيّاً»، جُرْأَةً مِنْكُمْ عَلى قَطِيعَةِ الرَّحِمِ وَ نَكْثِ الْعَهْدِ! أَ فَعَلى عَمْدٍ تَرَكْتُمْ كِتابَ اللّهِ وَ نَبَذْتُمُوهُ «وَراءَ ظُهُورِكُمْ»؟",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Y ahora vosotros pensáis que para nosotros, los Ahl al-Bayt (la Familia del Profeta) (paz sea sobre ellos), no hay herencia ni porción alguna.",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "«¿Acaso buscáis el juicio de la Era de la Ignorancia? (sura al-Ma'ida: versículo 50)» «¿Y quién es mejor que Dios en el juicio para un pueblo que tiene certeza? (sura al-Ma'ida: versículo 50)»."
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso no sabéis?"
+        },
+        {
+          "type": "p",
+          "text": "¡Sí! Tan claro como el sol radiante os es evidente que yo soy la hija de él [el Mensajero de Dios (paz y bendiciones sobre él y los suyos)]."
+        },
+        {
+          "type": "p",
+          "text": "¡Basta ya, musulmanes! ¿Acaso se me arrebatará por la fuerza la herencia de mi padre?"
+        },
+        {
+          "type": "p",
+          "text": "¡Oh hijo de Abī Quḥāfa! ¿Acaso está en el Libro de Dios que tú heredes de tu padre y yo no herede del mío? Si es así, «¡has traído algo asombroso!» (sura Maryam: versículo 27). ¡Has osado romper los lazos de sangre y quebrantar el pacto! ¿Acaso habéis abandonado deliberadamente el Libro de Dios y lo habéis «arrojado a vuestras espaldas?» (sura al-Anʿām: versículo 94)."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Sayyid Ḥusayn Ḥusaynī, Shukūh-e Yās: p. 36."
+        }
+      ]
+    },
+    {
+      "id": "ch-013",
+      "title": "13- Texto y traducción del sermón (12): Argumento de la herencia profética en el Corán",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20484",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cuando Dios, Bendito y (el Altísimo), dice: «Y Sulaymán heredó de Dawud», junto con lo que relató de la historia de Yahya y Zakariya, cuando dijo: «¡Señor!... concédeme de Tu parte un protector que me herede y herede de la familia de Ya'qub»; y dijo: «Y los parientes consanguíneos tienen mayor derecho unos sobre otros en el Libro de Dios»; y dijo: «Dios os prescribe respecto de vuestros hijos: al varón la porción de dos hembras»; y dijo: «Si alguno deja bienes, que haga testamento en favor de los padres y los parientes más cercanos, conforme a lo debido; es un deber sobre los temerosos de Dios»."
+        },
+        {
+          "type": "p",
+          "text": "¡¿Pretendisteis entonces que yo no tengo parte ni herencia de mi padre ni parentesco entre nosotros?! ¡¿Acaso Dios os ha particularizado con un versículo del que excluyó a mi padre? ¿O decís que los seguidores de dos religiones no se heredan entre sí?!"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso mi padre y yo no somos de una misma religión? ¿O es que vosotros conocéis mejor lo particular y lo general del Sagrado Corán que mi padre y mi primo? ¡Pues ahí la tienes, ensillada, amordazada y abominable! Estará contigo en tu tumba y te saldrá al encuentro el Día de tu reunión y resurrección."
+        },
+        {
+          "type": "p",
+          "text": "¡Qué excelente juez es Dios, qué excelente defensor es Muḥammad y qué excelente cita es la Resurrección! Dentro de poco seréis desviados, y en la Hora «los que sostienen la falsedad serán los perdedores», y no os servirá de nada cuando os arrepintáis. «Y para cada noticia hay un momento determinado, y pronto sabréis» «quién será aquel a quien le alcance un castigo que lo envilezca y sobre quien recaiga un castigo permanente»."
+        },
+        {
+          "type": "p",
+          "text": "Porque Dios, Bendito y (el Altísimo), dice: «Y Sulaymán heredó de Dawud. (sura al-Naml: versículo 16)», o lo que narró de Yahya y Zakariya, cuando dijo: «¡Señor!... concédeme de Tu parte un hijo que me herede y herede de la descendencia de Ya'qub. (sura Maryam: versículos 5 — 6)»; y también dijo: «Y algunos parientes [del difunto] tienen mayor derecho que otros en el Libro de Dios. (sura al-Anfal: versículo 75)»; y también dijo: «Dios os prescribe respecto de vuestros hijos: al varón la porción de dos hembras. (sura al-Nisa': versículo 11)»; y también: «Si a alguno de vosotros le llega la muerte y deja bienes, que haga testamento en favor de los padres y los parientes más cercanos, conforme a lo debido; es un deber sobre los que se guardan [los piadosos]. (sura al-Baqara: versículo 180)»"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso pensáis, pues, que no me corresponde de mi padre parte ni herencia? ¿Y que entre mi padre y yo no existe vínculo alguno? ¿Acaso Dios ha destinado un versículo [sobre la herencia] exclusivamente para vosotros, del cual mi padre queda fuera y excluido? ¿O pretendéis que mi padre y yo no somos de la misma religión?"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso mi padre y yo no somos de una misma religión y credo? ¿O es que vosotros conocéis mejor lo general y lo particular del Sagrado Corán que mi padre y mi primo, [para haberme arrebatado Fadak]?"
+        },
+        {
+          "type": "p",
+          "text": "¡He aquí! Toma esta montura ensillada y embridada y llévatela, pues estará contigo en tu tumba y te saldrá al encuentro en la reunión y la resurrección."
+        },
+        {
+          "type": "p",
+          "text": "¡Qué excelente juez es Dios, qué excelente defensor es Muḥammad y qué excelente cita es la Resurrección! Pronto sabréis que os habéis desviado, y en el Día de la Resurrección «los que dicen falsedades serán los perdedores» (sura al-Jāthiya: versículo 27). Entonces el arrepentimiento no servirá de nada, y «para cada noticia hay un momento determinado, y pronto sabréis» (sura al-Anʿām: versículo 67) «a quién alcanzará un castigo que lo envilezca y sobre quién recaerá un castigo permanente»."
+        },
+        {
+          "type": "p",
+          "text": "(sura Hūd: versículo 39)"
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hossein Hosseini, Shokuh-e Yas: págs. 38 a 40."
+        }
+      ]
+    },
+    {
+      "id": "ch-014",
+      "title": "14- Texto y traducción del sermón (13): Queja ante la tumba del Profeta",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20505",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Luego se volvió (paz sea sobre ella) hacia la tumba de su padre, la congoja le ahogó la voz y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "Después de ti hubo noticias y graves acontecimientos,"
+        },
+        {
+          "type": "p",
+          "text": "si hubieras sido testigo de ellos, la calamidad no habría sido tan grande."
+        },
+        {
+          "type": "p",
+          "text": "Te hemos perdido como la tierra pierde su lluvia copiosa,"
+        },
+        {
+          "type": "p",
+          "text": "y tu pueblo se ha corrompido: sé testigo de ellos y no te ausentes."
+        },
+        {
+          "type": "p",
+          "text": "Todo linaje tiene cercanía y rango"
+        },
+        {
+          "type": "p",
+          "text": "ante Dios, cercano a los más próximos."
+        },
+        {
+          "type": "p",
+          "text": "Hombres nos revelaron los secretos de sus pechos"
+        },
+        {
+          "type": "p",
+          "text": "cuando partiste y la tierra se interpuso entre tú y nosotros."
+        },
+        {
+          "type": "p",
+          "text": "Hombres nos mostraron ceño adusto y nos menospreciaron"
+        },
+        {
+          "type": "p",
+          "text": "cuando te perdimos, y toda la tierra fue usurpada."
+        },
+        {
+          "type": "p",
+          "text": "Ya sabrá quien se apoderó del poder la injusticia cometida contra nuestro círculo,"
+        },
+        {
+          "type": "p",
+          "text": "el Día de la Resurrección, a dónde habrá de retornar."
+        },
+        {
+          "type": "p",
+          "text": "Eras luna llena y luz con la que se alumbraban,"
+        },
+        {
+          "type": "p",
+          "text": "sobre ti descendían los Libros del Dueño de la Majestad."
+        },
+        {
+          "type": "p",
+          "text": "Y Gabriel nos acompañaba con las aleyas,"
+        },
+        {
+          "type": "p",
+          "text": "فَقَدْ فُقِدْتَ وَ كُلُّ الْخَيْرِ مُحْتَجِبٌ",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Luego se dirigió hacia la tumba de su padre, el llanto le ahogó la garganta y dijo:",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "¡Padre! Después de ti nos sobrevinieron duras pruebas y acontecimientos que, si hubieras estado presente, no habrían sido tan graves y difíciles."
+        },
+        {
+          "type": "p",
+          "text": "Te hemos perdido como la tierra pierde sus lluvias torrenciales, y tu comunidad se ha corrompido. ¡He aquí! Sé testigo de nosotros y no apartes de nosotros tu rostro."
+        },
+        {
+          "type": "p",
+          "text": "Y toda familia que tenía un rango ante Dios, también lo tenía entre sus allegados; pero unos hombres nos revelaron los rencores atesorados en sus pechos, cuando tú falleciste y la tierra se interpuso entre nosotros y tú."
+        },
+        {
+          "type": "p",
+          "text": "Otros nos mostraron el ceño y nos humillaron, cuando tú partiste de entre nosotros; como si toda la faz de la tierra hubiera sido usurpada y saqueada."
+        },
+        {
+          "type": "p",
+          "text": "¡Pronto sabrán quienes cometieron injusticia contra nuestra familia a dónde habrán de retornar en la Resurrección!"
+        },
+        {
+          "type": "p",
+          "text": "Tú eras luna llena y luz que iluminaba a los mundos, y sobre ti descendían los mensajes del Señor Poderoso."
+        },
+        {
+          "type": "p",
+          "text": "Mientras estuviste entre nosotros, Gabriel (paz sea sobre él) nos era familiar con las aleyas que traía. Pero en cuanto nos dejaste, todo bien se veló y se apartó de nosotros."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hossein Hosseini, Shokuh-e Yas: págs. 42 a 44."
+        }
+      ]
+    },
+    {
+      "id": "ch-015",
+      "title": "15- Texto y traducción del sermón (14): Elegía y dolor por la separación",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20519",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mis tierras se me han estrechado después de haber sido amplias,"
+        },
+        {
+          "type": "p",
+          "text": "y a tus dos nietos se les infligió una humillación que para mí es aflicción."
+        },
+        {
+          "type": "p",
+          "text": "¡Ojalá la muerte nos hubiera alcanzado antes que a ti,"
+        },
+        {
+          "type": "p",
+          "text": "cuando partiste y los montículos de tierra se interpusieron ante ti!"
+        },
+        {
+          "type": "p",
+          "text": "Ciertamente hemos sido golpeados por una desgracia como no la sufrió ningún afligido"
+        },
+        {
+          "type": "p",
+          "text": "de entre las criaturas, ni persa ni árabe."
+        },
+        {
+          "type": "p",
+          "text": "Así que te lloraremos mientras vivamos y mientras queden"
+        },
+        {
+          "type": "p",
+          "text": "para nosotros ojos que derramen lágrimas a raudales."
+        },
+        {
+          "type": "p",
+          "text": "Y continuó diciendo:"
+        },
+        {
+          "type": "p",
+          "text": "Fuiste para mí un protector celoso mientras viviste,"
+        },
+        {
+          "type": "p",
+          "text": "yo caminaba por la llanura y tú eras mi ala."
+        },
+        {
+          "type": "p",
+          "text": "Pero hoy me humillo ante el vil y me guardo"
+        },
+        {
+          "type": "p",
+          "text": "de él, y rechazo a mi opresor con la palma de la mano."
+        },
+        {
+          "type": "p",
+          "text": "Y si una tórtola llora de pena,"
+        },
+        {
+          "type": "p",
+          "text": "por él, en la noche sobre una rama, yo lloro por la mañana."
+        },
+        {
+          "type": "p",
+          "text": "¡Padre! Las ciudades se me estrecharon después de su amplitud, y el sol radiante de los rostros de tus dos nietos [Hasan y Husayn (paz sea sobre ellos)] se eclipsó en tu ausencia y me sumió en el dolor y la aflicción."
+        },
+        {
+          "type": "p",
+          "text": "¡Ojalá la muerte nos hubiera alcanzado antes que a ti, cuando partiste y los montículos de tierra se interpusieron entre nosotros! Ninguno entre los árabes y los no árabes fue golpeado por una desgracia y un dolor como los nuestros."
+        },
+        {
+          "type": "p",
+          "text": "Por siempre, mientras vivamos y existamos, nuestros ojos llorarán por ti y verterán lágrimas."
+        },
+        {
+          "type": "p",
+          "text": "Y entonces Fátima (paz sea sobre ella) recitó de este modo:"
+        },
+        {
+          "type": "p",
+          "text": "Mientras viviste, fuiste siempre mi protector, y yo caminaba con holgura, pues tú eras mi ala. Pero hoy me humillo por la fuerza ante el vil, me guardo de él y rechazo a mi opresor con mi propia mano."
+        },
+        {
+          "type": "p",
+          "text": "¡Padre! Si la tórtola llora de pena por la noche sobre una rama, ¡yo lloro en el alba clara del día!"
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hossein Hosseini, Shokuh-e Yas: págs. 44 a 46."
+        }
+      ]
+    },
+    {
+      "id": "ch-016",
+      "title": "16- Texto y traducción del sermón (15): Llamado a los Ansar y pedido de auxilio",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20544",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Luego dirigió su mirada hacia los Ansar y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "¡Oh comunidad de los restantes, soportes de la religión y guardianes del Islam! ¿Qué es esta languidez en socorrerme, esta tardanza en auxiliarme, este menoscabo de mi derecho y este sueño ante la injusticia que se me comete?"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso no decía el Mensajero de Dios, mi padre (paz y bendiciones sobre él y los suyos): «Al hombre se le preserva en sus hijos»? ¡Qué pronto habéis innovado y qué rauda ha sido esta acometida! Y tenéis capacidad para lo que reclamo, y fuerza para lo que pido y pretendo."
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso decís: «Ha muerto Muhammad (paz y bendiciones sobre él y los suyos), el Mensajero de Dios»?"
+        },
+        {
+          "type": "p",
+          "text": "Pronunció, pues, un discurso solemne ante Dios: amplió su ámbito, hizo manar su elocuencia, lamentó su brecha y la tierra se oscureció por su ausencia. Los elegidos de Dios se entristecieron; el sol y la luna se eclipsaron y las estrellas se dispersaron por su desgracia; las esperanzas se frustraron, las montañas se humillaron, los bienes fueron devorados, el sagrado recinto fue violado y la inviolabilidad fue envilecida con su muerte; la comunidad cayó en la discordia, la oscuridad la cubrió y la verdad murió."
+        },
+        {
+          "type": "p",
+          "text": "فَتِلْكَ وَاللّهِ النّازِلَةُ الْكُبْرى، وَ الْمُصِيبَةُ الْعُظْمى، لا مِثْلُها نازِلَةٌ وَ لا بائِقَةٌ عاجِلَةٌ.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Luego dirigió una mirada severa hacia los Ansar y dijo:",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "¡Oh grupo de los que han quedado atrás, auxiliares de la comunidad y guardianes del Islam! ¿Qué es esta flojedad respecto de mí, qué es esta debilidad en socorrerme, qué es esta desatención a mi derecho y qué negligencia y qué sueño ante aquello que se me ha arrebatado injustamente?"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso no dijo mi padre, el Mensajero de Dios (paz y bendiciones sobre él y los suyos): «La dignidad de un hombre se preserva en medio de sus hijos»? ¡Qué pronto habéis obrado! ¡Y con qué premura habéis llevado a cabo el asunto antes de que llegara su momento! Es como si hubieseis extraído la manteca del cabrito antes de tiempo, siendo sin embargo capaces. Ayudadme en aquello que yo quería y en aquello que perseguía. ¿Acaso decís que Muhammad, el Mensajero de Dios (paz y bendiciones sobre él y los suyos), ha muerto?!"
+        },
+        {
+          "type": "p",
+          "text": "Ciertamente, ¡por Dios!, fue un acontecimiento inmenso: su brecha es amplia, su reparación inalcanzable, y la tierra se oscureció por su pérdida. Los elegidos de Dios se afligieron; el sol y la luna se eclipsaron en duelo por él y las estrellas, al derramarse, se dispersaron. Las esperanzas quedaron sin fruto; las montañas inclinaron la cabeza en señal de respeto y se derrumbaron; los bienes fueron saqueados; su sagrado recinto fue quebrantado y en su muerte se ultrajó su inviolabilidad; la discordia se apoderó de la comunidad, la oscuridad envolvió el mundo y la verdad y la realidad se despidieron de la vida."
+        },
+        {
+          "type": "p",
+          "text": "¡Por Dios! Esta fue la más grande de las adversidades dolorosas y difíciles, semejante a la cual no ha venido ni vendrá en el porvenir."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hosein Hoseini, Shokuh-e Yas: pp. 48-50."
+        }
+      ]
+    },
+    {
+      "id": "ch-017",
+      "title": "17- Texto y traducción del sermón (16): Testimonio del Corán y consecuencias de la pérdida",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20560",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Esta calamidad, el Libro de Dios la proclama en vuestros hogares, en vuestros atardeceres y en vuestras alboradas; resuena en vuestros oídos con clamor, grito, recitación y melodía."
+        },
+        {
+          "type": "p",
+          "text": "Y antes ya había sobrevenido a los profetas de Dios y a Sus enviados un juicio decisivo y un decreto ineludible: «Muhammad no es sino un Mensajero; antes de él pasaron otros mensajeros. ¿Acaso, si él muere o es matado, volveréis sobre vuestros talones? Quien se vuelva sobre sus talones no dañará en nada a Dios, y Dios recompensará a los agradecidos»."
+        },
+        {
+          "type": "p",
+          "text": "أَيْهاً بَنِى قَيْلَةَ! أَاُهْضَمُ تُراثَ أَبِى وَ اَنْتُمْ بِمَرْأًى مِنِّى وَ مَسْمَعٍ وَ مُنْتَدًى وَ مَجْمَعٍ؟ تَلْبَسُكُمُ الدَّعْوَةُ وَ تَشْمَلُكُمُ الْخَبْرَةُ، وَ فِيكُمُ الْعُدَّةُ وَ الْعَدَدُ، وَ لَكُمُ الدّارُ وَ الْجُنَنُ وَ الاَْداةُ وَ الْقُوَّةُ، وَ عِنْدَكُمُ السِّلاحُ وَ الْجُنَّةُ، تُوافِيكُمُ الدَّعْوَةُ فَلاتُجِيبُونَ؟! وَ تَأْتِيكُمُ الصَّرْخَةُ فَلاتُغِيثُونَ؟! وَ اَنْتُمْ مَوْصُوفُونَ بِالْكِفاحِ، مَعْرُوفُونَ بِالْخَيْرِ وَ الصَّلاحِ.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Este es un acontecimiento doloroso que el Libro de Dios ha proclamado en vuestras casas, al alba y al atardecer, y cuyo clamor, grito, recitación y melodía llegan siempre a vuestros oídos.",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "Y asimismo el Libro de Dios ha traído lo que acaeció a los profetas y a los enviados anteriores, como decreto y fallo ineluctable de Dios: «Y Muhammad no es sino un Mensajero de Dios, antes del cual también vinieron profetas que han pasado; ¿acaso, si él muriera o fuera muerto, volveríais sobre vuestros pasos de la Era de la Ignorancia y apostataríais? Y quien vuelva sobre sus pasos y apostate, en nada dañará a Dios, y Dios recompensará pronto a los agradecidos»."
+        },
+        {
+          "type": "p",
+          "text": "(Sura de la Familia de ‘Imrán: versículo 144)"
+        },
+        {
+          "type": "p",
+          "text": "¡Ay, hijos de Qayla [Aws y Jazray, de entre los Ansar]! ¿Se me ha de apartar de mi derecho mientras vosotros estáis ante mi vista y mi oído y en mi consejo, y vuestra asamblea está a mi alcance? Mi clamor os envuelve y mis mensajes llegan a vuestros oídos; tenéis tanto número como preparación, casa y refugio, herramientas y fuerza, y armas y escudo están a vuestra disposición. ¡Mi clamor os llega y no respondéis! ¡Mi petición de auxilio está en vuestros oídos y no me amparáis! Y, sin embargo, antes erais famosos por el valor, la bravura y la gallardía, y conocidos por el bien, la bondad y la rectitud."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hosein Hoseini, Shokuh-e Yas: pp. 50 a 54."
+        }
+      ]
+    },
+    {
+      "id": "ch-018",
+      "title": "18- Texto y traducción del sermón (17): Recordatorio del apoyo previo de los Ansar",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20574",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Y vosotros sois la primera élite de Dios que fue escogida, y la selecta que fue elegida para nosotros, los Ahl al-Bayt (la Familia del Profeta). Os enfrentasteis a los árabes y encarasteis los asuntos, soportasteis la fatiga y el cansancio, os alzasteis contra las naciones y luchasteis contra los valientes. No cesábamos ni cesabais: os ordenábamos y obedecíais. Hasta que, por nuestra causa, la morada se asentó para vosotros, y por nosotros giró para vosotros la rueda del Islam, y fluyó la leche de los días, y se sometió el clamor del politeísmo, y se apaciguó el arrebato de la falsedad, y se extinguieron los fuegos de la guerra, y se calmó la llamada al tumulto, y se consolidó el orden de la religión."
+        },
+        {
+          "type": "p",
+          "text": "فَاَنّى جُرْتُمْ بَعْدَ الْبَيَانِ وَ اَسْرَرْتُمْ بَعْدَ الاِْعْلانِ وَ نَكَصْتُمْ بَعْدَ الاِْقْدامِ وَ اَشْرَكْتُمْ بَعْدَ الاْءِيمانِ وَ جَبُنْتُمْ بَعْدَ الشَّجاعَةِ، عَنْ قَوْمٍ «نَكَثُوا اَيْمانَهُمْ مِنْ بَعْدِ عَهْدِهِمْ وَ طَعَنُوا فى دِينِكُمْ. فَقاتِلُوا أَئِمَّةَ الْكُفْرِ اِنَّهُمْ لا اَيْمانَ لَهُمْ لَعَلَّهُمْ يَنْتَهُونَ». «أَلا تُقاتِلُونَ قَوْماً نَكَثُوا أَيْمانَهُمْ وَ هَمُّوا بِاِخْراجِ الرَّسُولِ وَ هُمْ بَدَؤُوكُمْ أَوَّلَ مَرَّةٍ أَتَخْشَوْنَهُمْ فَاللّهُ اَحَقُّ اَنْ تَخْشَوْهُ اِنْ كُنْتُمْ مُؤْمِنِينَ»",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Y vosotros sois los primeros elegidos de Dios, que fuisteis escogidos para nosotros, los Ahl al-Bayt (la Familia del Profeta) (paz sea sobre ellos). Vosotros fuisteis quienes os alzasteis a combatir contra los árabes y afrontasteis las dificultades con facilidad, soportando penas y durezas; os levantasteis contra otras naciones y luchasteis intrépidamente contra valientes y campeones, sin escudo ni armadura. Siempre nosotros ordenábamos y vosotros obedecíais, hasta que por nuestra parte os llegó la estabilidad, y por medio de nosotros la rueda del Islam giró sobre vuestro eje, y se obtuvieron los beneficios de los tiempos, y el clamor del politeísmo se silenció, y el arrebato de la desviación y la falsedad se apaciguó, y los fuegos de la guerra se extinguieron, y el clamor del tumulto se calmó, y el orden de la religión se consolidó.",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "Ahora, ¿adónde habéis ido tras la claridad de la verdad, que después de proclamarla la ocultasteis, y después de avanzar retrocedisteis, y tras la fe os inclinasteis al politeísmo, y tras la valentía os volvisteis al temor?"
+        },
+        {
+          "type": "p",
+          "text": "Temisteis de un pueblo «que quebrantó el pacto y la alianza y halló defectos en vuestra religión. ¡Combatid, pues, a los caudillos de la incredulidad, pues ellos rompieron sus juramentos y pactos, quizá así desistan de su proceder (sura al-Tawba: versículo 12)». «¿Acaso no combatiréis a una gente que quebrantó sus juramentos y se empeñó en expulsar al Mensajero [de Medina], y fueron ellos quienes iniciaron la guerra? ¿Los teméis? Pues Dios es más digno de que Le temáis, si en verdad decís que sois creyentes (sura al-Tawba: versículo 13)»."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hosein Hoseini, Shokuh-e Yas: pp. 54 a 56."
+        }
+      ]
+    },
+    {
+      "id": "ch-019",
+      "title": "19- Texto y traducción del sermón (18): Reproche a la apatía y al apego mundano",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20711",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "أَلا وَ قَدْ أَرى وَاللّهِ اَنْ قَدْ اَخْلَدْتُمْ اِلَى الْخَفْضِ، وَ اَبْعَدْتُمْ مَنْ هُوَ اَحَقُّ بِالْبَسْطِ وَ الْقَبْضِ، وَ رَكَنْتُمْ اِلَى الدَّعَةِ. وَ نَجَوْتُمْ بِالضِّيقِ مِنَ السَّعَةِ، فَعُجْتُمْ عَنِ الدِّينِ وَ مَجَجْتُمُ الَّذِى وَعَيْتُمْ وَ دَسَعْتُمُ الَّذِى سَوَّغْتُمْ. فَ ﴿إِنْ تَكْفُرُوا اَنْتُمْ وَ مَنْ فِى الْأَرْضِ جَمِيعاً فَاِنَّ اللّهَ لَغَنِىٌّ حَمِيدٌ﴾، ﴿أَلَمْ يَأْتِكُمْ نَبَأُ الَّذِينَ مِنْ قَبْلِكُمْ قَوْمِ نُوحٍ وَ عادٍ وَ ثَمُودَ وَ الَّذِينَ مِنْ بَعْدِهِمْ لا يَعْلَمُهُمْ اِلاَّ اللّهُ، جاءَتْهُمْ رُسُلُهُمْ بِالْبَيِّناتِ فَرَدُّوا اَيْدِيَهُمْ فى اَفْواهِهِمْ وَ قالُوا اِنّا كَفَرْنا بِما اُرْسِلْتُمْ بِهِ وَ اِنّا لَفِى شَكٍّ مِمّا تَدْعُونَنا اِلَيْهِ مُرِيبٍ﴾.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "¡Atención! Juro por Dios que veo que os habéis apoyado en la comodidad de la vida, habéis rechazado a quien era más digno de contraer y extender los asuntos, os habéis inclinado al bienestar y os habéis complacido en pasar de la estrechez a la holgura. Os habéis torcido y desviado del camino de la religión, habéis arrojado lo que habíais guardado y habéis devuelto lo que habíais ingerido con facilidad.",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "Pues «si vosotros y todos los habitantes de la tierra renegáis, ello no causará daño alguno a Dios; pues Él es el único Rico y Loable (sura Ibrahim: versículo 8)», «¿Acaso no os ha llegado la noticia de los antiguos, como el pueblo de Noé, ‘Ād y Thamūd, y también de quienes vinieron después de ellos, cuya historia nadie conoce sino Dios? Pues sus profetas vinieron a ellos con pruebas claras, pero ellos se llevaron las manos a la boca y dijeron: “Ciertamente renegamos de lo que se os ha enviado y estamos en duda y vacilación respecto de aquello a lo que nos llamáis” [tomad de ellos una lección ejemplar] (sura Ibrahim: versículo 9)»."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hosein Hoseini: Shokuh-e Yas: pp. 56 a 58."
+        }
+      ]
+    },
+    {
+      "id": "ch-020",
+      "title": "20- Texto y traducción del sermón (19): Conocimiento de la traición y cierre del argumento",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20725",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "¡Sabedlo! He dicho lo que he dicho con pleno conocimiento del abandono que os ha invadido y de la perfidia que vuestros corazones han interiorizado. Mas no ha sido sino el desbordamiento del alma, el soplo de la ira, el desfallecimiento de la lanza, la flaqueza de la certeza y la efusión del pecho, y para dejar cortada toda excusa."
+        },
+        {
+          "type": "p",
+          "text": "فَدُونَكُمُوها فَاحْتَقِبُوها مُدْبِرَةَ الظَّهْرِ، مَهِيضَةَ الْعَظْمِ، خَوْراءَ الْقَناةِ، ناقِبَةَ الْخُفِّ، باقِيَةَ الْعارِ، مَوْسُومَةً بِغَضَبِ الْجَبّارِ وَ شَنارِ الْأَبَدِ، مَوْصُولَهًبِ «نارِ اللّهِ الْمُوقَدَةِ الَّتِى تَطَّلِعُ عَلَى الاَْفْئِدَةِ، اِنَّها عَلَيْهِمْ مُؤْصَدَةٌ فى عَمَدٍ مُمَدَّدَةٍ» فَبِعَيْنِاللّهِ ما تَفْعَلُونَ «وَ سَيَعْلَمُ الَّذِينَ ظَلَمُوا أَىَّ مُنْقَلَبٍ يَنْقَلِبُونَ».",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "¡Ea! En verdad, lo que he dicho lo he dicho tras reflexión y meditación, pues el haberme abandonado se ha mezclado con vuestra alma y la deslealtad y el engaño se han apoderado de vuestros corazones. Pero mis palabras de hoy son porque mi alma ha llegado a los labios, mi pena es profunda, la fuerza de mi espíritu ha menguado, vuestra fe se ha inclinado hacia la debilidad, mi dolor y mi aflicción son abundantes, y porque es menester cortar vuestra excusa y completar mi prueba; así pues, tomad ahora las riendas [del califato o de Fadak] y lleváoslas.",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "Montad en el camello pretendido, mientras su lomo está herido, sus huesos quebrados, su vigor debilitado, su pata rota, su oprobio y su ignominia permanentes, marcado con la ira de Dios, el Poderoso, y con la infamia eterna, y unido al fuego encendido de Dios. «Un fuego que se enciende sobre los corazones y los envuelve, fuegos como columnas que se elevan hasta el firmamento (sura al-Humaza: versículos 6 al 9)»."
+        },
+        {
+          "type": "p",
+          "text": "¡Sí! Lo que cometéis está ante los ojos de Dios. «Y pronto sabrán los injustos a dónde retornarán! (sura ash-Shu‘arā’: versículo 227)»."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hosein Hoseini, Shokuh-e Yās: pp. 58 al 60."
+        }
+      ]
+    },
+    {
+      "id": "ch-021",
+      "title": "21- Texto y traducción del sermón (20): Sección final y advertencia del castigo",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20779",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "[Sección final]"
+        },
+        {
+          "type": "p",
+          "text": "Y yo soy la hija de «un amonestador para vosotros ante un castigo severo». «¡Urdi, pues, contra mí todos juntos y no me deis tregua!», actuad, «que nosotros actuaremos, y esperad, que nosotros esperaremos»."
+        },
+        {
+          "type": "p",
+          "text": "¡Señor nuestro! Juzga entre nosotros y nuestro pueblo con la verdad, pues Tú eres el mejor de los jueces. «Y sabrán los incrédulos para quién es el fin último de la Morada»."
+        },
+        {
+          "type": "p",
+          "text": "«Y di: ¡Actuad!, que Dios verá vuestra obra, y también Su Mensajero y los creyentes». «Y a cada ser humano le hemos atado su sino al cuello»."
+        },
+        {
+          "type": "p",
+          "text": "«فَمَنْ يَعْمَلْ مِثْقالَ ذَرَّةٍ خَيْراً يَرَهُ وَ مَنْ يَعْمَلْ مِثْقالَ ذَرَّةٍ شَرّاً يَرَهُ»؛ وَ كَاَنَّ الْأَمْرَ قَدْ قُصِرَ.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Y yo soy [Fátima (paz sea sobre ella)] la hija de aquel que «en la proximidad del Día de la Resurrección os amonesta ante su duro castigo. (sura Saba’: versículo 46)».",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "«Ahora urdid contra mí y no me deis tregua (sura Hūd: versículo 55)» y llevad a cabo vuestra obra, que nosotros «también llevaremos a cabo la nuestra, y aguardad el porvenir, que nosotros también aguardamos el porvenir. (sura Hūd: versículos 121 y 122)»."
+        },
+        {
+          "type": "p",
+          "text": "¡Señor mío! Juzga entre nosotros y nuestra comunidad con la verdad, pues Tú eres el mejor de los jueces, y «pronto sabrán los incrédulos para quién es el buen fin de la Morada. (sura ar-Ra‘d: versículo 42)»."
+        },
+        {
+          "type": "p",
+          "text": "«Y di, ¡oh Profeta!: ¡Actuad como queráis!, que pronto Dios, Su Mensajero y los creyentes verán el resultado de vuestra obra (sura at-Tawba: versículo 105)» y «a cada persona le hemos colgado al cuello el registro de sus obras (sura al-Isrā’: versículo 13)»; «así, quien haya hecho el peso de un átomo de bien, lo verá, y quien haya hecho el peso de un átomo de mal, lo verá (sura az-Zalzala: versículos 7 y 8)»."
+        },
+        {
+          "type": "p",
+          "text": "[Parece que el asunto se consumó en poco tiempo y llegó a su resultado [y es que vosotros fuisteis desleales y probaréis el resultado]]."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Seyyed Hosein Hoseini, Shokuh-e Yās: pp. 60 al 62."
+        }
+      ]
+    },
+    {
+      "id": "ch-022",
+      "title": "22- Comentario (1): La ingratitud de la comunidad tras el Profeta",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20185",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Después de que el Mensajero purificado del Islam, el Profeta Muhammad Mustafá (paz y bendiciones sobre él y los suyos), respondió al llamado de la invitación a la Verdad y entregó su alma al Creador de las almas, los derechos de los Ahl al-Bayt (la Familia del Profeta) de la Inmaculada Pureza (paz sea sobre ellos) fueron usurpados uno tras otro por los indignos de la época; el primero y más importante de ellos fue la cuestión del califato y la sucesión inmediata de Amir al-Mu'minin, ‘Alī (paz sea sobre él), lo cual preparó el terreno para las demás injusticias y opresiones que se cometieron contra estas sagradas personas."
+        },
+        {
+          "type": "p",
+          "text": "Aún no habían pasado más de unos pocos días del martirio del Noble Profeta cuando la casa de su único recuerdo, la Sincera y Pura Señora, en la que ni siquiera los ángeles divinos entraban sin permiso, fue incendiada y se osó atentar contra la sagrada persona de aquella gran dama del Paraíso; y en medio de ello, se cometieron crímenes sumamente atroces y espantosos que la pluma no tiene capacidad de escribir ni la lengua de expresar."
+        },
+        {
+          "type": "p",
+          "text": "¿Qué pluma puede trazar en las páginas del papel los sangrientos y aterradores sucesos ocurridos entre puerta y pared, y qué lengua hay que pueda relatarlos?"
+        },
+        {
+          "type": "p",
+          "text": "Por ello, prescindimos de su exposición y dirigimos toda nuestra disertación en torno a la usurpación de Fadak cometida contra aquella noble señora."
+        },
+        {
+          "type": "p",
+          "text": "Tal como se ha expuesto, no había transcurrido aún mucho tiempo desde el doloroso ascenso del señor de los Mensajeros divinos, cuando se echaron los cimientos de la injusticia y la opresión contra su purificada familia, los cuales habrán de continuar hasta el levantamiento de la última Prueba de Dios de la descendencia pura de aquel gran señor; y uno de los más importantes de ellos fue la cuestión de la usurpación de Fadak, que por mandato de Dios (el Altísimo), tras el descenso del noble versículo: «Y da a los parientes cercanos su derecho», le había sido entregada por él a su única heredera; y por orden directa del usurpador del califato, le fue arrebatada."
+        },
+        {
+          "type": "p",
+          "text": "Y este era el momento más idóneo posible para reivindicar los derechos arrebatados de los Ahl al-Bayt (la Familia del Profeta) de la infalibilidad y la pureza (paz sea sobre ellos), lo cual debía llevarse a cabo por parte de la única heredera de aquel amado que había partido."
+        },
+        {
+          "type": "p",
+          "text": "¡Ay, y mil veces ay, que los tiempos hayan llegado a tal punto que Fátima la Purísima, quien se encontraba postrada en el lecho de la enfermedad y cuyo purificado corazón ardía en la separación de su noble padre, tuviera que presentarse en la Mezquita del Profeta y hablar ante una reunión de hombres no mahram!"
+        },
+        {
+          "type": "p",
+          "text": "No había otra alternativa; pues aquella venerable señora debía cumplir esta gran misión divina para que la verdad quedara manifiesta para todos, para que el velo del engaño y la perfidia se retirara del feo rostro de la hipocresía y la incredulidad de los líderes del golpe de Saqifa, y para que se consumara la prueba concluyente sobre todos hasta el Día de la Resurrección."
+        }
+      ]
+    },
+    {
+      "id": "ch-023",
+      "title": "23- Comentario (2): Presencia de Fátima Zahra en la mezquita del Profeta",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20214",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Segunda parte: La presencia de la Señora del Paraíso en la Mezquita del Profeta."
+        },
+        {
+          "type": "p",
+          "text": "Según la narración histórica, después de que la noticia de la usurpación de Fadak por parte de los líderes del golpe de Saqifa [Abu Bakr y 'Umar (la maldición de Dios sea sobre ambos)] llegara a la Señora de los dos mundos, Su Santidad al-Zahra' la Purísima (paz sea sobre ella), se colocó el velo sobre la cabeza, se cubrió con el manto y salió de la casa, y en medio de un grupo de mujeres de los Banu Hashim se dirigieron hacia la Mezquita del Profeta, que no se encontraba lejos de su casa."
+        },
+        {
+          "type": "p",
+          "text": "La Señora del Paraíso salió de su morada mientras su corazón aún ardía y se consumía por la separación de su padre, a quien acababa de perder, así como por las calamidades que le habían sobrevenido después de él, y no encontraba para sí más recurso que el llanto y el duelo."
+        },
+        {
+          "type": "p",
+          "text": "La única heredera del Profeta Sellador (paz y bendiciones sobre él y los suyos), cuya espalda se había encorvado como un arco por la intensidad de las calamidades que en este breve lapso le habían acaecido, salió de la casa con un corazón colmado de pesar y duelo y se dirigió hacia la mezquita."
+        },
+        {
+          "type": "p",
+          "text": "Su manto se arrastraba por el suelo y caminaba al modo de su noble padre, hasta que entró en la mezquita. Aquella misma mezquita en la que, hasta pocos días antes, sus virtudes y excelencias eran expuestas por la más excelsa personalidad del mundo de lo posible, el Mensajero del Señor de los mundos; pero ahora, sobre aquel mismo púlpito desde el cual el más noble de las criaturas pronunciaba sus discursos y, señalando la luminosa morada de aquella oprimida, ordenaba a todos rendir respeto a aquella luminosa morada y a sus moradores, se había sentado el más vil individuo del mundo de lo posible y, tras ordenar el asalto con leña y fuego, señalaba aquella casa con su mano traicionera."
+        },
+        {
+          "type": "p",
+          "text": "Mientras Abu Bakr (la maldición de Dios sea sobre él) se hallaba sentado sobre el púlpito profético en medio de un grupo de muhajirines y ansares, la Señora del Paraíso entró en la mezquita con la espalda encorvada y se situó tras un cortinaje para decir aquello que por parte de Dios, el Altísimo y Supremo, y de Su purificado Mensajero se le había encomendado comunicar."
+        }
+      ]
+    },
+    {
+      "id": "ch-024",
+      "title": "24- Comentario (3): Mensaje de la Señora del Paraíso a las mujeres del Paraíso",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20249",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Después de que la Señora del Paraíso se presentara en la Mezquita del Profeta para reivindicar los derechos arrebatados a los Ahl al-Bayt (la Familia del Profeta), poseedores de la Inmaculada Pureza (paz sea sobre ellos), se situó tras un cortinaje para hacer llegar a oídos de los presentes el mensaje de la opresión sufrida por los Ahl al-Bayt (la Familia del Profeta) del Profeta Sellador, Su Santidad Muhammad al-Mustafa (paz y bendiciones sobre él y los suyos), y para recordarles el pacto y la alianza que habían contraído con Dios y con Su Mensajero respecto a la sucesión y el liderazgo del Conquistador de Badr y Hunayn, Amir al-Mu'minin 'Ali (paz sea sobre él). Y en este movimiento simbólico de la Señora del Paraíso hay un mensaje especial para las mujeres que tienen el honor de seguir a aquella noble señora, y ese gran mensaje es este: la dignidad y el rango de la mujer musulmana que ha sido honrada con la aceptación de la wilaya de Amir al-Mu'minin se encuentra en una posición elevada de santidad y decoro, que no debe ser expuesta ante las miradas impuras de los extraños y los ajenos."
+        },
+        {
+          "type": "p",
+          "text": "Sí; la Señora de las mujeres del Paraíso, quien ante un anciano ciego se cubría y consideraba que el mejor patrimonio para la mujer es estar preservada de la mirada de los no mahram, y que por esta idea y este pensamiento divino suyo recibió del más noble de las criaturas, Su Santidad Muhammad al-Mustafa, la declaración: «atestiguo que eres una parte de mí», tras la dolorosa pérdida de su noble padre vio la situación de la comunidad islámica tan sumida en la crisis que no encontró más alternativa que presentarse en una reunión de hombres no mahram, para así cumplir su misión divina."
+        },
+        {
+          "type": "p",
+          "text": "Ella, que por mandato del Creador Justiciero estaba encomendada a cumplir esta magna misión, entregó todo su ser para poder estar a la altura de ella; por ello, en aquel momento en que se situó tras el velo, exhaló desde lo más profundo de su corazón un lamento tal que, por la intensidad de su ardor y su dolor, la asamblea se conmocionó y el clamor de los presentes en la mezquita se alzó en llanto y gemido."
+        },
+        {
+          "type": "p",
+          "text": "Y ¡ay, y mil veces ay!, que este gran mensaje de la señora de las mujeres del Paraíso (la paz de Dios sea sobre ella) se ha desvaído entre quienes afirman seguir a aquella gran señora, y con pretextos vanos e infundados se presentan en reuniones con hombres no emparentados; y en medio de esto, aunque un grupo de mujeres de la comunidad creyente sigue viéndose comprometido con la senda y el método de la señora de las mujeres del Paraíso y ha resistido y se ha contenido en estas pruebas quebrantadoras de los últimos tiempos, que son resultado de las ofensivas culturales de los enemigos de los chiíes, de la indiferencia de los responsables culturales y de la falta de celo de algunos hombres de la sociedad; con todo, lamentablemente, un grupo de ellas parece haberse hastíado de esta senda y este método de la señora de las mujeres del Paraíso y busca para sí otra senda y otro método."
+        },
+        {
+          "type": "p",
+          "text": "Por ello han seguido la cultura de los extranjeros y, por este medio, se han sumido en una pérdida inmensa en la vida de este mundo y en la del Más Allá."
+        },
+        {
+          "type": "p",
+          "text": "Ojalá que, mediante la reflexión sobre los sublimes contenidos del sermón glorioso de Fadak, pronunciado por la esposa de Amir al-Mu'minin, se insufle un espíritu renovado en el cuerpo fatigado y debilitado de quienes, a causa de la propaganda envenenada de ajenos y extraños, se han alejado de ella, y que, al regresar hacia ella, se vean de nuevo en el regazo de aquella madre misericordiosa; pues las mujeres que han alcanzado el honor de aceptar el walaya de los doce Imames han venido a la existencia por su luz y su retorno será también hacia ella, y no hallarán sosiego al amparo de nadie que no sea ella."
+        }
+      ]
+    },
+    {
+      "id": "ch-025",
+      "title": "25- Comentario (4): El clamor incesante detrás de la cortina",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20271",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Según el relato histórico, la Señora de los dos mundos, Fátima al-Zahra (paz sea sobre ella), tras la usurpación de Fadak, entró en la mezquita del Profeta en medio de un grupo de mujeres de los Banu Hashim y se situó tras el velo, a fin de transmitir su mensaje celestial a quienes se hallaban presentes allí."
+        },
+        {
+          "type": "p",
+          "text": "Ella debía presentarse allí para exponer ante ellos verdades de suma importancia, de modo que constituyeran una guía para las conciencias puras que buscan la verdad y un argumento concluyente para los obstinados y contumaces que persiguen la falsedad y se oponen con terquedad y hostilidad a la verdad y a sus manifestaciones. Y aunque las palabras preciosas de la esposa de Amir al-Mu'minin no surtieron efecto aquel día en aquella asamblea confusa y sumida en el sueño de la negligencia, el eco de estas palabras, a lo largo de la historia, ha forjado gestas y ha hecho temblar los cuerpos de los tiranos y los opresores."
+        },
+        {
+          "type": "p",
+          "text": "La gesta que aquel día tan importante y delicado, y a la vez tan frío, amargo y tenebroso, levantó la esposa del vencedor de Badr y de Hunayn, no solo no se enfrió ni se apagó con el paso del tiempo, sino que fue como una ola impetuosa y desbordante cuya intensidad y vehemencia no han cesado de acrecentarse a lo largo de la historia; y ahora, cuando han transcurrido más de mil cuatrocientos treinta años desde aquel suceso, la voz del rugido de la Dama celestial —cuya cólera y cuya ira traen consigo la cólera y la ira de Dios, el Vengador, el Dominador— sigue siendo audible al oído del alma y perceptible con todo el ser; y un día no lejano este clamor alcanzará su extremo y arrebatará a los demonios de la época toda posibilidad de respiro, pues en aquel día nadie podrá apaciguar su rugido, llegado a su cumbre, sino la última Prueba divina de su descendencia pura, que, con una venganza gravísima y quebrantadora que tomará del partido de Satanás el maldito, hallará sosiego."
+        },
+        {
+          "type": "p",
+          "text": "En aquel día en que la injusticia y la opresión se hayan extendido por todo el mundo y el clamor de los buscadores de la verdad en el universo haya quedado sofocado en los pechos, de pronto el rugido fatimí conmocionará el mundo y arrebatará la calma y el sosiego a los caudillos de la tiranía y de la opresión, y"
+        },
+        {
+          "type": "p",
+          "text": "En verdad, se puede afirmar que en esta era angustiosa, en la que la gente de la fe sufre duramente los embates del partido de Satanás, el maldito, lo único que les brinda consuelo y sosiego es oír el eco de la voz de la esposa del conquistador de Badr y aquel llanto que llega al oído del alma, el cual les muestra a un Dios que, por un lado, es sabio y, conforme a Su sabiduría, concede plazo a los tiranos y rebeldes del mundo, y dirige a su soberano el llamamiento: «Ciertamente, eres de aquellos a quienes se les ha concedido plazo hasta el día del tiempo conocido» (sura al-Hiyr, versículos 37 y 38); y que, por otro lado, es avasallador y todopoderoso, y acecha en el camino de ellos, y les arroja al rostro: «Ciertamente, tu Señor está en acecho» (sura al-Fayr, versículo 14);"
+        },
+        {
+          "type": "p",
+          "text": "y es entonces cuando se insufla un espíritu nuevo en sus cuerpos fatigados, hasta tal punto que sienten hallarse en la presencia del gran salvador de la humanidad, el Huyyat ibn al-Hasan (que Dios, (el Altísimo), apresure su noble aparición), y aguardan la emisión de la orden de ataque por parte de ese soberano poderoso, para que en un abrir y cerrar de ojos devasten la tierra y el tiempo sobre el partido de Satanás, el maldito, dispersen y aniquilen a su conjunto y arranquen su nefasto pergamino de la extensión del universo."
+        }
+      ]
+    },
+    {
+      "id": "ch-026",
+      "title": "26- Comentario (5): Déjenme llorar",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20298",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Quinta parte: Dejad que llore..."
+        },
+        {
+          "type": "p",
+          "text": "Después de que Umm Abīhā, Fátima la Purísima (paz sea sobre ella), se presentó en la Mezquita del Profeta y se situó tras un velo para pronunciar su discurso, antes de abrir los labios para hablar, lanzó desde lo más profundo de su corazón un gemido desgarrador cuya intensidad de dolor y ardor hizo llorar a todos los presentes en la mezquita, y el clamor de su llanto y lamento se elevó hasta el cielo."
+        },
+        {
+          "type": "p",
+          "text": "Entonces guardó silencio por unos instantes, hasta que el clamor y el llanto de la gente se apagaron y su murmullo se calmó."
+        },
+        {
+          "type": "p",
+          "text": "Después de que el silencio se apoderó de toda la mezquita, la esposa del Comandante abrió los labios para hablar y se dedicó a la alabanza y glorificación de Dios, y luego envió bendiciones a la sagrada persona de su noble padre, Su Santidad Muhammad al-Mustafá (paz y bendiciones sobre él y los suyos), momento en el cual, por segunda vez, se elevó la voz del llanto y el lamento de la gente."
+        },
+        {
+          "type": "p",
+          "text": "Tras unos minutos en que el silencio reinó en la mezquita, la madre de los dos señores y señora de los jóvenes del Paraíso procedió a pronunciar su contundente sermón, cuya contemplación, además de familiarizar al ser humano con un inmenso conjunto de cuestiones doctrinales y de conocimientos religiosos puros, le insufla el espíritu de lucha contra la opresión y le otorga como regalo la clarividencia fatimí."
+        },
+        {
+          "type": "p",
+          "text": "Y qué bueno es que repasemos en nuestra mente lo que se ha expresado en estas frases y no pasemos junto a ello con ligereza."
+        },
+        {
+          "type": "p",
+          "text": "En verdad, ¿qué había sucedido en la comunidad islámica con la dolorosa pérdida del señor de las criaturas, Su Santidad Muhammad al-Mustafá, que, según numerosos hadices que existen en los libros acreditados de los chiitas y en los libros de los seguidores del golpe de Saqīfa, y según lo atestigua la historia, la situación de la comunidad llegó a la apostasía y todo cambió de golpe, y la instrucción más importante de aquel querido recién partido —que era la cuestión de la sucesión de Amir al-Mu'minin, ‘Alī (paz sea sobre él)— fue relegada al olvido, y la recomendación de Dios el Exaltado y de Su purificado Mensajero respecto al amor y la amistad hacia los Ahl al-Bayt (la Familia del Profeta) de la Inmaculación y la Pureza, que había sido presentada como la recompensa y el salario de la misión profética, fue ignorada, y su sagrada persona fue objeto de osadía, y se les crearon condiciones tan caóticas y turbulentas que la gran defensora del honor de Dios, el Altísimo, se vio obligada a poner pie en la mezquita y a pronunciar un discurso ante aquella gente de corazón de piedra?!"
+        },
+        {
+          "type": "p",
+          "text": "Y en medio de esto, lo que causa un profundo pesar y lamento es esto: ¿por qué aquellos que pretenden ser sus amigos y amantes no buscan los conocimientos sublimes que aquella noble señora mencionó en el luminoso sermón de Fadak, y son indiferentes y desatentos respecto a ellos?"
+        },
+        {
+          "type": "p",
+          "text": "Miremos un poco a nuestro alrededor y preguntemos a unos y otros; encontraremos cuán lejos estamos de ellos y cuán desprovistos y privados estamos de los conocimientos puros que aquella gran Señora expuso en este su sermón celestial."
+        },
+        {
+          "type": "p",
+          "text": "Y ahora que vemos todas las puertas cerradas ante nosotros y hemos caído en tal desamparo y aflicción que parece que ni siquiera nuestras súplicas ascienden a lo alto, es sumamente necesario y urgente que extendamos nuestras manos necesitadas hacia la mejor madre de la era y obtengamos su complacencia de cualquier modo posible; quizá eleve sus manos agraviadas ante la soberanía de Dios, (el Altísimo), y haga por nosotros una súplica; pues si alcanzamos esta gracia y tomamos su súplica como provisión de nuestro camino, sin duda habremos logrado la felicidad de este mundo y del otro."
+        },
+        {
+          "type": "p",
+          "text": "Y qué bueno es que, con la reforma de nosotros mismos y de quienes nos rodean, preparemos el terreno para que su súplica sea por la aparición de nuestro señor bondadoso, el Huyyat ibn al-Hasan al-Askari (que Dios, (el Altísimo), apresure su noble aparición), pues con su venida será arrancado de la extensión del universo todo tipo de opresión e injusticia, y la justicia y la equidad envolverán al mundo; amén, oh Señor de los mundos."
+        }
+      ]
+    },
+    {
+      "id": "ch-027",
+      "title": "27- Comentario (6): ¡Yo soy Fátima!",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20322",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La Señora de los dos mundos, después de recordar importantes asuntos relativos al tawhid, la profecía, el imamato y las pruebas de los preceptos, se dirigió a la concurrencia presente en la mezquita y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "«¡Oh gente! Sabed que yo soy Fátima y que mi padre es Muhammad (paz y bendiciones sobre él y los suyos)»."
+        },
+        {
+          "type": "p",
+          "text": "¡Ea, oh gente! Sabed que yo soy Fátima y que mi padre es Muhammad (paz y bendiciones sobre él y los suyos). Al comienzo lo dije y ahora también lo digo: no me equivoco en mis palabras ni yerro en mis actos."
+        },
+        {
+          "type": "p",
+          "text": "Un Profeta vino a vosotros de entre vosotros mismos, a quien le resultaban penosas y dolorosas vuestras aflicciones. Fue sumamente diligente en vuestra guía y orientación, y con los creyentes fue bondadoso y afectuoso; así pues, si lo conocéis, hallaréis que él es mi padre, no el padre de otras mujeres de la comunidad."
+        },
+        {
+          "type": "p",
+          "text": "Él es el hermano del hijo de mi tío, Alí (paz sea sobre él), no el hermano de otros hombres de la sociedad."
+        },
+        {
+          "type": "p",
+          "text": "En verdad, ¡qué linaje tan honorable y enorgullecedor es este!"
+        },
+        {
+          "type": "p",
+          "text": "Pero..."
+        },
+        {
+          "type": "p",
+          "text": "¿A dónde ha llegado realmente la situación de la comunidad, que el único legado del Sello de los Profetas se ve obligado, antes de presentar su queja y reclamar justicia ante esa multitud de corazón endurecido, a presentarse a sí misma?"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso no reconocían al único legado de su Profeta y no habían oído de su lengua sus virtudes y méritos?"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso había pasado tanto tiempo desde la pérdida de su Profeta como para que hubieran olvidado así todas las cosas?"
+        },
+        {
+          "type": "p",
+          "text": "Sí, ellos habían oído muchos de los méritos de la Familia de la Profecía y habían visto de ellos numerosos milagros, y se los habían relatado unos a otros, y todo ello permanecía en su mente y en su memoria, y nada habían borrado del recuerdo; pero su único problema era una gran y peligrosa dolencia que había penetrado en el núcleo de su pensamiento y de su sentimiento, a causa de la cual no podían reflexionar sobre lo que recordaban ni conmoverse ante lo que veían y oían."
+        },
+        {
+          "type": "p",
+          "text": "Si no hubieran estado aquejados de esta inmensa dolencia, jamás"
+        },
+        {
+          "type": "p",
+          "text": "habrían podido permanecer como espectadores y testigos del asalto y la osadía contra aquella elevada morada en la que se hallaban presentes el Legatario legítimo del noble Profeta (paz y bendiciones sobre él y los suyos) y la Señora de las mujeres de los moradores del Paraíso, junto con los dos señores y maestros de los jóvenes de los moradores del Paraíso."
+        },
+        {
+          "type": "p",
+          "text": "Sí, y en verdad que ellos eran la encarnación más plena y perfecta de aquellas personas de condición extraviada y desviada a las que el Dios Vengador y Dominante alude en Su Libro, cuando dice:"
+        },
+        {
+          "type": "p",
+          "text": "﴿أَ فَلَمْ يَسيرُوا فِي الْأَرْضِ فَتَكُونَ لَهُمْ قُلُوبٌ يَعْقِلُونَ بِها أَوْ آذانٌ يَسْمَعُونَ بِها فَإِنَّها لا تَعْمَى الْأَبْصارُ وَ لكِنْ تَعْمَى الْقُلُوبُ الَّتي فِي الصُّدُورِ﴾.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso no han viajado por la tierra para tener corazones con los que comprender la verdad, u oídos atentos con los que escuchar (el llamado de la verdad)?",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "(Sura al-Hayy: versículo 46)"
+        },
+        {
+          "type": "p",
+          "text": "Sí, sus ojos aparentes no están ciegos; sino que son los corazones que se hallan en sus pechos los que se han cegado."
+        }
+      ]
+    },
+    {
+      "id": "ch-028",
+      "title": "28- Comentario (7): El método de predicación del Profeta",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20342",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Fátima al-Zahra (paz sea sobre ella), después de presentarse ante la concurrencia reunida en la Mezquita del Profeta, hizo referencia a los numerosos esfuerzos y a la incansable fatiga de su noble padre en el camino de la propagación de la religión y del cumplimiento de la misión divina, y dijo: vino a vosotros un Profeta a quien le resultaban penosas y dolorosas vuestras aflicciones, y que fue sumamente diligente en vuestra guía, y con los creyentes fue bondadoso y afectuoso."
+        },
+        {
+          "type": "p",
+          "text": "Él proclamó su misión con un clamor resonante y advirtió a la gente del castigo divino. Separó su camino luminoso del camino de los politeístas, quebró su fuerza y les apretó la garganta."
+        },
+        {
+          "type": "p",
+          "text": "Él los invitaba sin cesar hacia su Señor con argumentos firmes y hermosas exhortaciones. Rompía los ídolos y sometía a los arrogantes; hasta que todos fueron derrotados y emprendieron la huida."
+        },
+        {
+          "type": "p",
+          "text": "En consecuencia, se apartó el velo tenebroso de la noche y amaneció con claridad, y la verdad y la realidad resplandecieron y se manifestaron desde su lugar original; y a continuación, el líder y guía de la religión abrió los labios para hablar, se acalló el alboroto de los demonios, cayó por tierra el estandarte de los mezquinos hipócritas y se desataron los nudos de la incredulidad y la enemistad; hasta que alcanzasteis el éxito de abrir los labios y pronunciar con un grupo de personas luminosas y de rostro blanco: «No hay más dios que Dios»."
+        },
+        {
+          "type": "p",
+          "text": "Sí..."
+        },
+        {
+          "type": "p",
+          "text": "En verdad, el noble Profeta (paz y bendiciones sobre él y los suyos) soportó en el camino de la propagación de la religión pura de Dios numerosos sufrimientos y penalidades, y enfrentó muchos daños por parte de los incrédulos y los hipócritas, hasta el punto de que dijo: «Ningún profeta fue dañado como lo fui yo».(1)",
+          "footnotes": [
+            {
+              "ref": "1",
+              "text": "al-Wafi: t. 2, p. 235."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Y fue como resultado de sus agotadores esfuerzos que la gente, grupo tras grupo, abrazaba la religión del Islam y renunciaba a sus creencias supersticiosas y contaminadas de politeísmo, hasta el punto de que Dios, el Altísimo, dijo acerca de ellos: «Y verás a la gente entrar en la religión de Dios en multitudes». Y verás a la gente entrar en la religión de Dios en multitudes.(2)",
+          "footnotes": [
+            {
+              "ref": "2",
+              "text": "El Noble Corán: sura al-Nasr, versículo 2."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Que la paz y las bendiciones de Dios, el Exaltado, y de todos los puros del mundo sean sobre su espíritu purificado y sobre sus nobles Ahl al-Bayt (la Familia del Profeta), quienes nos otorgaron la felicidad de este mundo y del más allá y nos salvaron de caer en la vida de la Era de la Ignorancia."
+        },
+        {
+          "type": "p",
+          "text": "Fuentes: Kashf al-Ghumma fī Maʿrifat al-Aʾimma: vol. 2, p. 537."
+        },
+        {
+          "type": "p",
+          "text": "Manāqib Āl Abī Ṭālib (paz sea sobre él): vol. 3, p. 247."
+        }
+      ]
+    },
+    {
+      "id": "ch-029",
+      "title": "29- Comentario (8): Situación de la comunidad en la era de la ignorancia",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20357",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Umm Abīhā, Fāṭima al-Ṭāhir (paz sea sobre ella), tras exponer la personalidad de su noble padre, aludió a la situación caótica de la comunidad en la Era de la Ignorancia y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "Antes de la proclamación del mensaje, estabais todos al borde de los fosos del fuego del Infierno; por la debilidad, la impotencia y la bajeza que teníais, estabais a punto de ser tragados como la saliva de la boca o como un bocado ya masticado."
+        },
+        {
+          "type": "p",
+          "text": "Erais como leña de la que se aprovechaban los que encendían el fuego, y estabais continuamente pisoteados por los tiranos y los arrogantes."
+        },
+        {
+          "type": "p",
+          "text": "Antes de la misión del Profeta del Islam (paz y bendiciones sobre él y los suyos), bebíais agua putrefacta y vuestro alimento eran hojas de árboles y carne y piel seca de animales; erais despreciables y humillados, y vivíais constantemente en estado de temor y terror, no fuera que algunos de los alrededores os atacaran, os aplastaran bajo sus pies y os arrebataran vuestra existencia."
+        },
+        {
+          "type": "p",
+          "text": "La esposa del Comandante, tras exponer la posición baja y envilecida en que se hallaban antes de la misión del Profeta Noble, aludió a las abundantes bendiciones que él les trajo y dijo: En tales circunstancias y condiciones fue cuando Dios, el Bendito y (el Altísimo), os salvó por la bendición del señor Muḥammad después de tanta humillación, abyección e impotencia; ciertamente, después de que mi padre soportara numerosos padecimientos y daños en el enfrentamiento con los salteadores y bandidos árabes, y después de que se enfrentara con los rebeldes y los tiranos de la Gente del Libro, claro está, con el auxilio del Señor, pues cada vez que ellos avivaban el fuego de la guerra, él lo extinguía."
+        },
+        {
+          "type": "p",
+          "text": "Sí, la esposa del conquistador de Badr y Hunayn, que hablaba con suma firmeza y autoridad ante aquella gente ingrata que la había menospreciado, les recordó su pasado vergonzoso y colmado de humillación en la Era de la Ignorancia, y luego les hizo presente el secreto de su éxito, que no era sino la dirección eficaz y digna de su noble padre y los agotadores esfuerzos de aquel querido recién partido; para que volvieran en sí y no tuvieran por cosa ligera y sin valor el elevado rango del liderazgo y la guía de la gran comunidad islámica, ni lo pusieran en manos de cualquier persona vil."
+        },
+        {
+          "type": "p",
+          "text": "Pero, por desgracia, la situación y el estado de aquella gente sumida en la negligencia eran mucho más graves de lo que permitía que volvieran en sí con algunas exhortaciones y consejos y regresaran del camino equivocado que habían tomado."
+        },
+        {
+          "type": "p",
+          "text": "Aquellos, con su indiferencia y falta de atención a las palabras preciosas de la Dama del Paraíso, demostraron ante el mundo que eran la encarnación evidente y manifiesta de las personas aturdidas y ebrias a las que Dios, el Altísimo, recordó a su Profeta en Su Libro, en la «sura al-Hiyr, versículo 72», y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "«Por tu vida, que ellos, en su embriaguez, andan desorientados». «¡Por tu vida!, que ellos, en su embriaguez, andan desorientados [y han perdido por completo su razón y su discernimiento]»."
+        }
+      ]
+    },
+    {
+      "id": "ch-030",
+      "title": "30- Comentario (9): Esfuerzos de Alí en el avance del islam",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20383",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La señora Fátima al-Zahra (paz sea sobre ella), tras exponer la lamentable situación de la comunidad antes de la misión profética del Profeta (paz y bendiciones sobre él y los suyos), aludió a las virtudes de Amir al-Mu'minin ‘Alí (paz sea sobre él) y a su papel especial en hacer frente a los embates de los incrédulos y los politeístas, así como en la elevación (el Altísimo) y el progreso de la comunidad islámica, y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "«Cada vez que el cuerno de Satanás se alzaba o un dragón de entre los politeístas abría la boca, mi padre enviaba hacia ellos a su hermano ‘Alí ibn Abi Talib y lo arrojaba en sus fauces; y él no regresaba de su misión hasta haberles infligido un severo escarmiento y haber apagado las chispas de su fuego con los golpes tajantes de su espada.»"
+        },
+        {
+          "type": "p",
+          "text": "Sí, él soportó numerosos sufrimientos en el camino de la religión de Dios y, en el cumplimiento de los mandatos divinos, fue siempre diligente y activo. Era cercano al Mensajero de Dios en todos los aspectos y, entre los amigos de Dios, era señor y maestro, que se remangaba con resolución y era bienhechor de todos."
+        },
+        {
+          "type": "p",
+          "text": "En el cumplimiento de sus misiones era diligente y esforzado, y en el camino de Dios, el reproche de los censuradores no tenía efecto alguno sobre él."
+        },
+        {
+          "type": "p",
+          "text": "La esposa del conquistador de Badr y Ḥunayn, en la continuación de su discurso, se dirigió a aquella multitud negligente e insensible con un tono de reproche, y los censuró y reprendió por la cobardía y la búsqueda de comodidad que se habían apoderado de su ser, y dijo: Y todo esto mientras vosotros pensabais en la comodidad de la vida y en la búsqueda del bienestar; acurrucados en un rincón, ocupados en la broma y la diversión, libres y despreocupados de todo sufrimiento, pasabais el tiempo esperando nuestra perdición y atentos a las noticias [para conspirar contra nosotros]."
+        },
+        {
+          "type": "p",
+          "text": "Cada vez que ocurría un suceso, erais dados a la retirada, y cuando llegaba el momento de la guerra y el combate, echabais a correr."
+        },
+        {
+          "type": "p",
+          "text": "Sí; y esta era la descripción del rostro de aquella comunidad que hacía grandes y elevadas pretensiones; pero cuando llegaba el momento de la acción, cerraban los labios y se acurrucaban en un rincón."
+        },
+        {
+          "type": "p",
+          "text": "Con una breve reflexión en la historia islámica, nos encontramos con numerosos ejemplos de esta vil conducta suya, uno de cuyos casos más importantes es la historia de la batalla de Uhud, en la que, tentados por los botines de guerra, descuidaron la sensible misión que tenían encomendada, sellaron una dura derrota para el frente del Islam e infligieron graves bajas al ejército islámico."
+        },
+        {
+          "type": "p",
+          "text": "Si tal disposición no hubiera existido en lo profundo de su ser y no hubiera sometido por completo su personalidad, jamás habrían permanecido callados ante las numerosas y aterradoras injusticias y opresiones que fueron cometidas por los individuos más viles de la época contra el único legado de su Profeta, ni las habrían respaldado con su elocuente silencio, ni se habrían condenado a sí mismos, por esta vía, a la desdicha de este mundo y del otro;"
+        },
+        {
+          "type": "p",
+          "text": "pues con esta acción suya se convirtieron en los promotores de un terreno funesto e infausto, en virtud del cual se estableció el fundamento de la injusticia y la opresión contra los Ahl al-Bayt (la Familia del Profeta), la gente de la infalibilidad y la pureza (paz sea sobre ellos), el cual continúa hasta el levantamiento de la última Prueba divina de la descendencia pura de Fátima la Purísima; y todo esto ocurrió mientras ellos mismos habían escuchado en numerosas ocasiones al Profeta (paz y bendiciones sobre él y los suyos) presentar la ira y la cólera divinas en la ira y la cólera de la Señora del Paraíso, la señora Fátima la Purísima, y ordenar a todos amarla y profesarle afecto, y prohibirles severamente y advertirles contra cometer cualquier clase de injusticia y opresión contra ella."
+        }
+      ]
+    },
+    {
+      "id": "ch-031",
+      "title": "31- Comentario (10): Amargos sucesos tras el martirio del Profeta",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20396",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Umm Abiha, la señora Fátima la Purísima (paz sea sobre ella), después de haber reprendido severamente a la concurrencia presente en la mezquita, aludió a su conspiración tras el martirio del Profeta Sello (paz y bendiciones sobre él y los suyos) y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "«Después de que Dios (el Altísimo) eligió para Su Profeta la morada de los profetas y el lugar de Sus elegidos [y aquel noble respondió al llamado de la Verdad y se apresuró hacia su Señor], vuestra hipocresía se manifestó, la vestidura de la religión se deterioró, aquellos extraviados que habían cerrado los labios abrieron la lengua, y los individuos viles, insignificantes y olvidados salieron a escena.»"
+        },
+        {
+          "type": "p",
+          "text": "El jefe de los malhechores alzó la voz; avanzó ante vosotros con arrogancia y se lanzó a campar a sus anchas, y mientras tanto [Satanás vio el terreno propicio] sacó la cabeza de su collar y os llamó hacia sí, y vio que aceptasteis su invitación y que aguardabais su engaño y su astucia."
+        },
+        {
+          "type": "p",
+          "text": "Entonces os incitó a levantaros y comprobó que erais ligeros de mente e insignificantes. Con la insinuación de unas cuantas palabras y consignas os agitó y comprobó que os alborotabais y enfurecíais con rapidez; en consecuencia, registrasteis a vuestro nombre la montura del califato, que no os pertenecía, y descendisteis en un abrevadero ajeno."
+        },
+        {
+          "type": "p",
+          "text": "¡Qué feo y vergonzoso es el estado de quienes, después de haber sido liberados, gracias a los esfuerzos incansables del señor de las criaturas, el señor Muhammad al-Mustafá, en un tiempo muy breve, de la miserable situación pasada, y de haber visto sus asuntos enderezados, y de encontrarse, desde todos los puntos de vista materiales y espirituales, ante un terreno propicio para alcanzar la felicidad y el bienestar de este mundo y del otro, al perder a la más excelsa personalidad del universo, se inclinaron hacia su pasado y, alejándose de la Familia de la Profecía, dieron la espalda a su propia felicidad en este mundo y en el otro y, por su mala elección, firmaron su propia desdicha y desgracia!"
+        },
+        {
+          "type": "p",
+          "text": "Y esta situación deplorable continúa sin cesar y no solo no disminuye en su intensidad, sino que, con el paso del tiempo, su intensidad y su violencia se acrecientan, hasta el punto de que la injusticia y la opresión se apoderan del mundo, de tal modo que el ámbito de la vida se vuelve estrecho e insoportable para todos. Será en medio de semejante situación de agitación y confusión cuando la última prueba divina de la estirpe pura del Sello de los Mensajeros, el Profeta Muhammad al-Mustafá (paz y bendiciones sobre él y los suyos), Huyyat ibn al-Hasan al-‘Askarí (que Dios apresure su advenimiento), por permiso de Dios, el Vengador, el Dominador, saldrá de detrás del velo de la Ocultación, arrancará la alfombra de la injusticia y la opresión de la extensión del universo y llenará todos los lugares de justicia y equidad."
+        },
+        {
+          "type": "p",
+          "text": "Amén, oh Señor de los mundos."
+        }
+      ]
+    },
+    {
+      "id": "ch-032",
+      "title": "32- Comentario (11): Reprensión a los presentes en la mezquita",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20412",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La esposa del conquistador de Badr y Hunayn, después de haber expuesto importantes asuntos acerca de la personalidad sumamente vil y despreciable de los presentes en la Mezquita del Profeta, se dirigió a ellos una vez más con severas palabras y los reprendió y censuró duramente, diciendo:"
+        },
+        {
+          "type": "p",
+          "text": "Estos actos precipitados de vuestra parte se realizaron cuando aún no había pasado mucho tiempo de vuestro pacto y compromiso [con el noble Profeta (paz y bendiciones sobre él y los suyos) en el suceso de Ghadir Khumm], y la herida [de nuestro corazón afligido y apesadumbrado] por su pérdida era muy profunda y no había cicatrizado, y"
+        },
+        {
+          "type": "p",
+          "text": "Su sagrado cuerpo aún no había sido sepultado cuando vosotros, con el pretexto de que temíais el estallido de la sedición, llevasteis a cabo vuestro asunto con premura y sin la menor dilación; pero sabed que habéis caído en la sedición, y en verdad el Infierno rodea a los incrédulos. \"ألا في الفتنة سقطوا و إن جهنم لمحيطة بالكافرين\"(1)",
+          "footnotes": [
+            {
+              "ref": "1",
+              "text": "Sura de al-Tawba: aleya 49."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Sí; Umm Abiha, Fátima al-Zahra (paz sea sobre ella), con estas palabras suyas, además de proclamar de manera explícita el juicio de incredulidad contra aquella comunidad apóstata y hacérselo saber, descorrió también el velo de su mala educación y de la dureza de sus corazones, y los presentó como personas completamente ajenas a la cortesía y a la ética humana; la misma calamidad que afligió al ejército de Ibn Marjana y que, con los crímenes cometidos en la tragedia de Ninawa, anunció a los habitantes del mundo esta verdad amarguísima y aterradora: que no solo no tenían parte ni provecho alguno del Islam, sino que estaban también por completo desprovistos y privados de humanidad."
+        },
+        {
+          "type": "p",
+          "text": "Como si este suceso se hubiera repetido en el año sesenta y uno de la Hégira en la llanura de Ninawa, y esta misma escena se hubiera representado de nuevo el día de Ashura en otra forma, y el mundo de la existencia hubiera escuchado una vez más, con el oído del alma, el mensaje de la Señora del Paraíso desde la lengua pura de su hijo, Abu Abd Allah al-Husayn (paz sea sobre él), en su discurso dirigido al partido de Satanás de los omeyas; allí donde aquel noble señor alzó la voz ante los soldados de Ibn Marjana y dijo: \"ويحكم يا شيعة آل أبي سفيان! إن لم يكن لكم دين و كنتم لا تخافون المعاد فكونوا أحرارا في دنياكم\"(2)",
+          "footnotes": [
+            {
+              "ref": "2",
+              "text": "Bihar al-Anwar (ed. Beirut): vol. 45, p. 51."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Y..."
+        },
+        {
+          "type": "p",
+          "text": "¡Cuán duro y desgarrador es para el ser humano verse atrapado por un adversario obstinado y pertinaz que no se considera obligado por principio alguno: que no tiene compromiso religioso ni se atiene a la ética y a la cultura humanas! Y este es el sentido y el secreto de la súplica nocturna de la Señora de espalda encorvada de la morada de la revelación divina, que con el lamento de \"اللهم عجل وفاتی سریعا\" pedía a Dios, el Exaltado, que apresurara su muerte en la flor de la juventud."
+        },
+        {
+          "type": "p",
+          "text": "Fuentes y referencias:"
+        },
+        {
+          "type": "p",
+          "text": "Tasliyat al-Majalis wa Zinat al-Majalis: vol. 2, p. 318."
+        },
+        {
+          "type": "p",
+          "text": "Al-Luhuf 'ala Qatla al-Tufuf, traducción de Fahri: p. 120."
+        }
+      ]
+    },
+    {
+      "id": "ch-033",
+      "title": "33- Comentario (12): Pesar por el estado de una comunidad negligente",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20426",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Umm Abiha, Fátima al-Athar (paz sea sobre ella), en la continuación de sus palabras, manifestando un profundo pesar por la condición y el estado de aquel pueblo negligente y extraviado, se dirigió a ellos y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "¡Lejos estéis de ello! ¿Por qué os habéis vuelto así? ¿Hacia dónde vais? ¿Qué ha ocurrido para que caminéis por la senda del extravío? Cuando el Libro de Dios está ante vosotros, cuyas cuestiones son claras, cuyas disposiciones son luminosas y cuyos estandartes y signos están en alto; cuyas prohibiciones son conocidas y cuyas órdenes son manifiestas y evidentes. Pero vosotros lo habéis arrojado a vuestras espaldas y lo habéis ignorado."
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso habéis decidido renunciar a él por completo y no prestarle atención, o es que queréis juzgar según algo distinto de sus disposiciones?"
+        },
+        {
+          "type": "p",
+          "text": "¡Ah, qué mal sustituto han elegido los injustos en lugar de el Sagrado Corán! Y sabed que quien busque una religión distinta del Islam, jamás le será aceptada, y en la Otra Vida será de los perdedores."
+        },
+        {
+          "type": "p",
+          "text": "En verdad, la señora de las mujeres de los habitantes del Paraíso, Fátima al-Zahra’, al exponer estas palabras luminosas, realizó su último esfuerzo y su última tentativa, por si acaso se insuflaba un espíritu nuevo en su cuerpo exánime y se les concedía una nueva vida. Pero, por desgracia, su estado y su condición eran más lamentables aún de lo que permitía que, por medio de estas palabras, pudieran alcanzar la mejoría y liberarse de la aflicción en la que habían caído."
+        },
+        {
+          "type": "p",
+          "text": "Su ejemplo era como el de aquellas personas de las que Dios, el Altísimo, ha hecho mención en Su Libro y a Su Profeta le dice: «Ciertamente, tú no puedes hacer oír tu palabra a los muertos, ni puedes llamar a los sordos cuando vuelven la espalda, ni puedes guiar a los ciegos fuera de su extravío. Solo puedes hacer oír tu palabra a quienes están dispuestos a aceptar la fe en Nuestros signos y se someten ante la verdad». (1)",
+          "footnotes": [
+            {
+              "ref": "1",
+              "text": "Ciertamente, tú no puedes hacer oír a los muertos, ni puedes hacer oír la llamada a los sordos cuando vuelven la espalda dando la espalda, ni eres quien guíe a los ciegos fuera de su extravío. Solo haces oír a quienes creen en Nuestros signos, y ellos se someten."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "En verdad, todo su problema residía en que no estaban dispuestos a aceptar la fe ni se sometían ni se rendían ante la verdad; por ello, las palabras preciosas de la señora del Paraíso no solo no dejaron en ellos un efecto positivo, sino que aumentaron su extravío y su desviación e intensificaron su enfermedad."
+        },
+        {
+          "type": "p",
+          "text": "Sí; las palabras de la Señora de las mujeres del Paraíso, que no son sino la traducción de la palabra divina, tienen el mismo efecto que tiene el Libro luminoso de Dios: para los creyentes es causa de curación y misericordia, y para los injustos no hace sino aumentar la perdición y el daño.(2)",
+          "footnotes": [
+            {
+              "ref": "2",
+              "text": "Y hacemos descender de el Sagrado Corán lo que es curación y misericordia para los creyentes, y no hace sino aumentar a los injustos en perdición."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Notas y fuentes:"
+        },
+        {
+          "type": "p",
+          "text": "(Sura al-Naml: versículos 80 y 82)"
+        },
+        {
+          "type": "p",
+          "text": "(Sura al-Isrāʾ: versículo 82)"
+        }
+      ]
+    },
+    {
+      "id": "ch-034",
+      "title": "34- Comentario (13): Revelación de la conspiración para usurpar el califato",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20436",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Umm Abīhā, Fátima al-Ṭāhir (paz sea sobre ella), en la continuación de sus palabras, aludiendo a la usurpación del califato, descorrió el velo de una conspiración sumamente peligrosa y enorme por parte de individuos de la comunidad, y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "Sí, os apoderasteis de la montura del califato y no esperasteis ni un poco a que se calmara y os fuera entregada, para poder montarla con facilidad. Encendisteis el fuego y avivasteis la llama de la sedición, respondisteis al llamado de Satanás, el extraviador, y os decidisteis a apagar la luminosa religión divina y a eliminar la sunna del Profeta elegido (paz y bendiciones sobre él y los suyos)."
+        },
+        {
+          "type": "p",
+          "text": "Así manifestasteis que queríais recoger la espuma de la leche, cuando ya os habíais bebido toda la leche [en apariencia planteabais una cosa, pero en lo oculto perseguíais otra]. En secreto y en público estáis tras la conspiración contra la familia y los descendientes del Profeta Noble."
+        },
+        {
+          "type": "p",
+          "text": "La esposa del conquistador de Badr y Ḥunayn, después de dar noticia de la conspiración sumamente peligrosa de la comunidad contra la familia de la Profecía y de descorrer el velo del plan malvado de ellos contra los Ahl al-Bayt (la Familia del Profeta), gente de la infalibilidad y la pureza, informó de su plena disposición hasta la muerte frente a ellos, y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "Frente a vosotros soportaré como quien es despedazado con cuchillo y en cuyo cuerpo se han clavado las lanzas."
+        },
+        {
+          "type": "p",
+          "text": "Sí; tras la dolorosa pérdida del Profeta, misericordia para los mundos (raḥma lil-ʿālamīn), se cometió tal injusticia y opresión por parte de la comunidad aparentemente islámica contra la familia de la Profecía, que les arrebató la tranquilidad y el sosiego, hasta el punto de que su único legado se vio obligado a describir su propia situación frente a ellos como tan dura y crítica, y a considerarse a sí misma a la espera de toda clase de injusticia y opresión por parte de ellos; y finalmente la injusticia y el crimen de aquella gente ingrata y corta de miras llevaron las cosas a tal extremo e hicieron el ámbito tan duro e insoportable para la Señora del Paraíso, que se vio obligada a elevar las manos en súplica y, con el clamor allāhumma ʿajjil wafātī sarīʿan, pedir a Dios (el Altísimo) su propia muerte."
+        }
+      ]
+    },
+    {
+      "id": "ch-035",
+      "title": "35- Comentario (14): Condena al desprecio de los derechos de Ahl al-Bayt",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20451",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La esposa del conquistador de Badr y Ḥunayn, Fátima al-Ṭāhir (paz sea sobre ella), en la continuación de sus palabras, aludiendo a que aquella gente desleal ignoraba los derechos indiscutibles de los Ahl al-Bayt (la Familia del Profeta), gente de la infalibilidad y la pureza, los sometió a su severo reproche y dijo: ¿Acaso estáis en esa vana creencia de que en la ley divina no hay herencia para nosotros? ¿Acaso, con esta creencia que habéis adoptado, vais tras los preceptos de la Era de la Ignorancia? Para quienes son gente de certidumbre, ¿quién puede juzgar mejor que Dios? ¿Acaso realmente no sabéis estas cuestiones [y habéis cometido la infracción sin saberlo?! No, jamás es así que hayáis cometido algo sin saberlo]; antes bien, para cada uno de vosotros es más claro que el sol que yo soy la hija del Sello de los Profetas, Muḥammad al-Muṣṭafā (paz y bendiciones sobre él y los suyos)."
+        },
+        {
+          "type": "p",
+          "text": "Sí; la esposa del Comandante de la Palabra, al exponer estas cuestiones y estos puntos tan precisos e importantes, hizo comprender a los habitantes del mundo que la comunidad islámica, tras la pérdida del Profeta Noble, con conocimiento y conciencia cometió injusticia contra su único legado, la privó de su primer derecho, que estaba establecido para cada uno de los individuos de la comunidad, y ni siquiera respetó su dignidad en relación con ello."
+        },
+        {
+          "type": "p",
+          "text": "Con estas revelaciones de la Señora del Paraíso en aquel día tenebroso, quedó establecida y documentada para todos la base que invalida cualquier justificación respecto de aquella gente ingrata y apartada de la religión; y ante las palabras que ella expresó de manera transparente y explícita frente a ellos, toda opinión personal para presentar como inocentes a la gente de aquel tiempo será completamente rechazada, no será en modo alguno aceptable y no podrá ser admisible para ninguna persona consciente y justa."
+        },
+        {
+          "type": "p",
+          "text": "Y este es el secreto de la puesta en práctica de la conspiración perfectamente urdida que los hipócritas habían diseñado contra los Ahl al-Bayt (la Familia del Profeta) del noble Profeta; y si tal disposición no hubiera predominado sobre la masa de los individuos de la comunidad, jamás habría avanzado ni se habría ejecutado el proyecto antirreligioso de los jefes del golpe de Saqifa. Y este es el sentido y el secreto de la maldición y la execración de aquella comunidad desviada y enemiga de la verdad en la noble ziyarah de ‘Ashura, en la que tenemos el deber de, junto con la maldición y la execración de los asesinos de Fátima al-Zahra’ (paz sea sobre ella) y de su hijo sediento, Abu ‘Abd Allah al-Husayn (paz sea sobre él), maldecir y execrar también a aquellos que, al apoyar a los jefes de la injusticia y la opresión, prepararon el terreno para sus crímenes."
+        },
+        {
+          "type": "p",
+          "text": "Que Dios maldiga a la comunidad que asentó los cimientos de la injusticia y la opresión contra vosotros, los Ahl al-Bayt (la Familia del Profeta); que Dios maldiga a la comunidad que os apartó de vuestra posición y os despojó de los rangos en los que Dios os había situado; que Dios maldiga a la comunidad que os mató; y que Dios maldiga a quienes les allanaron el camino capacitándolos para combatiros."
+        },
+        {
+          "type": "p",
+          "text": "¡Que Dios maldiga a los líderes del golpe de Saqīfa y a sus seguidores!"
+        }
+      ]
+    },
+    {
+      "id": "ch-036",
+      "title": "36- Comentario (15): Reclamo del primer derecho divino",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20460",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La esposa del Conquistador de Badr y Hunayn, la señora Fátima la Purísima (paz sea sobre ella), en la continuación de sus palabras, dirigiéndose a la multitud presente en la mezquita, habló del primer derecho que, por disposición divina, les estaba establecido, y les pidió auxilio, diciendo: «¡Oh musulmanes! ¿Acaso es esta la condición de la justicia: que yo sea sometida y oprimida de este modo para reclamar mi herencia?!»"
+        },
+        {
+          "type": "p",
+          "text": "Al reflexionar sobre esta parte de las palabras de Umm Abiha, Fátima la Purísima, advertimos esta amarguísima verdad: que, a pesar de que la herencia figura entre los preceptos indiscutibles de la religión manifiesta del Islam, y es aceptada también en muchas otras escuelas, y en la comunidad islámica ha sido aceptada y admitida para todos, sin embargo, en el caso del Profeta del Islam fue ignorada."
+        },
+        {
+          "type": "p",
+          "text": "Sí; lo que en medio de esto es motivo de profundo pesar y lamento es esta cuestión amarga y dolorosa: que la comunidad del Islam, dada a la injusticia, aun considerando vigente la norma de la herencia para cada uno de los miembros de la comunidad y sin privar de ella a nadie, en cambio, respecto de la única heredera de su Profeta, la ignoró y le impidió este derecho indiscutible suyo. Y lo que agrava la intensidad de esta calamidad y de esta inmensa catástrofe es que, respecto de los herederos del Mensajero de Dios (paz y bendiciones sobre él y los suyos), dictaron la prohibición de heredar en particular contra su heredera más importante, que era la señora Fátima la Purísima (paz sea sobre ella), mientras que respecto de algunas de las esposas del noble Profeta no solo no hicieron tal cosa, sino que incluso les entregaron más de la parte y la porción que les correspondía. Y si examinamos con un poco más de detenimiento la conducta y el proceder de esta gente ingrata y alejada de la equidad respecto de la sagrada persona profética, advertimos que este asunto no fue el primero, y que antes de él estuvo la cuestión de su testamento, del cual también le impidieron disponer, a pesar de que reconocían este derecho incluso para las personas más humildes de la sociedad y no privaron de él a ningún otro miembro de la comunidad salvo a ella."
+        },
+        {
+          "type": "p",
+          "text": "Este es el grado supremo de su rencor y enemistad hacia la existencia amada del Profeta, Misericordia para los mundos, y hacia su familia purificada; enemistad que hasta hoy continúa por parte de sus seguidores, de quienes marchan tras ellos y de sus agentes."
+        },
+        {
+          "type": "p",
+          "text": "Sí; el atrevimiento contra las tumbas luminosas de los Ahl al-Bayt (la Familia del Profeta) de la Inmaculada Pureza, por diversos medios y formas, y la destrucción de sus vestigios y señales con pretextos vanos, es la continuación de aquella misma política satánica que, lamentablemente, seguirá hasta el momento en que el último Argumento divino, la señora Hujjat ibn al-Hasan al-Askari (que mi alma sea su rescate), salga de detrás del velo de la Ocultación. Pero lo que en medio de esto es anuncio de esperanza y motivo de alegría es la promesa categórica de Dios sobre la aparición de aquel Soberano poderoso del linaje de la Señora del Paraíso, que aparecerá en un día no lejano; y con su aparición no solo se detendrá este proyecto funesto, sino que, gracias a su espada haydarí, el rollo ominoso de los autores de estos crímenes inmensos será arrancado de la extensión del mundo de la existencia, y el gobierno de la justicia mahdaví reinará sobre el mundo entero."
+        },
+        {
+          "type": "p",
+          "text": "Amén, oh Señor de los mundos."
+        }
+      ]
+    },
+    {
+      "id": "ch-037",
+      "title": "37- Comentario (16): Severa reprimenda a Abu Bakr en la mezquita",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20483",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La esposa del Conquistador de Badr y Hunayn, la señora Fátima la Purísima (paz sea sobre ella), en la continuación de sus palabras, se dirigió a Abu Bakr ibn Abi Quhafa (que la maldición de Dios sea sobre él) con un tono despreciativo, lo reprendió severamente y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "«یَا ابْنَ أَبِي قُحَافَةَ! أ فِی كِتَابِ اللَّهِ أَنْ تَرِثَ أَبَاكَ وَ لَا أَرِثَ أَبِي؟! لَقَدْ جِئْتَ شَيْئاً فَرِيًّا»!",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "¡Oh, descendiente de Abu Quhafa! ¿Acaso figura en el Libro de Dios que tú heredes de tu padre, pero que yo no herede del mío? ¡[Ciertamente, con esta pretensión tuya] has forjado una calumnia y una mentira enormes [contra Dios y Su Mensajero]!",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "Sí; la esposa de Amir al-Mu'minin (paz sea sobre él), la señora Fátima la Purísima, quien después del Mensajero de Dios (paz y bendiciones sobre él y los suyos) fue la mayor defensora del sagrado ámbito del wilayah de Amir al-Mu'minin, Alí, en su primera alocución al primer usurpador del califato, con su tono despreciativo, no solo lo humilló y lo abatió severamente, sino que hizo comprender a todos que aquella persona que, sobre el púlpito profético, pretendía ser el sucesor de aquel gran señor, se hallaba en tal grado de extravío y perdición que atribuía falsedades a Dios y a Su Mensajero y era gente de engaño y mentira."
+        },
+        {
+          "type": "p",
+          "text": "Esta es la cumbre de la elocuencia y la fluidez del discurso de la Señora de la Casa de la Revelación divina, que con una frase brevísima ofreció la exégesis de numerosos versículos del Sagrado Corán y señaló su ejemplo manifiesto. Y el sentido de estas palabras de la Señora del Paraíso se aclara si reflexionamos un poco sobre la calumnia en los versículos correspondientes."
+        },
+        {
+          "type": "p",
+          "text": "Dios, (el Altísimo), en nueve versículos del Sagrado Corán, ha hablado de personas que son dadas a la calumnia contra la sagrada esfera de la Señoría divina, y las ha censurado severamente como las más injustas de las gentes; y en cada uno de esos versículos ha expuesto puntos de gran importancia en relación con su desventura y su castigo. Por ello, conviene que reflexionemos con la debida atención en los versículos correspondientes, para alcanzar la profundidad de las palabras de la Señora del Paraíso."
+        },
+        {
+          "type": "p",
+          "text": "وَ مَنْ أَظْلَمُ مِمَّنِ افْتَرى عَلَى اللَّهِ كَذِباً أَوْ كَذَّبَ بِالْحَقِّ لَمَّا جاءَهُ أَ لَيْسَ في جَهَنَّمَ مَثْوىً لِلْكافِرينَ.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "¿Y quién es más injusto que quien inventa una mentira contra Dios o desmiente la verdad cuando esta le llega? ¿Acaso no es el Infierno la morada de los incrédulos?",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "(Sura al-‘Ankabut: versículo 68)"
+        },
+        {
+          "type": "p",
+          "text": "Como se observa, Dios (el Altísimo) en este noble versículo, además de considerar incrédulos a quienes inventan calumnias contra la sagrada esfera de la Señoría divina, ha señalado el Infierno como su morada; y esta es la explicación y el comentario de las palabras de la Señora del Paraíso respecto al primero de los usurpadores de los derechos de los Ahl al-Bayt (la Familia del Profeta), los de la Inmaculada Pureza (paz sea sobre ellos)."
+        }
+      ]
+    },
+    {
+      "id": "ch-038",
+      "title": "38- Comentario (17): Reflexión sobre la personalidad de Abu Bakr (1)",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20504",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Parte decimoséptima: Una reflexión sobre la personalidad de Abu Bakr ibn Abi Quhafa (la maldición de Dios sea sobre él) a la luz de la declaración de Umm Abiha - 1"
+        },
+        {
+          "type": "p",
+          "text": "En la sesión anterior se expuso que la Señora de las mujeres del Paraíso, la Sagrada Fátima al-Zahra (la paz de Dios sea sobre ella), se dirigió a Abu Bakr ibn Abi Quhafa con un tono de menosprecio en su severo reproche, lo consideró persona de calumnia y lo censuró y amonestó con dureza."
+        },
+        {
+          "type": "p",
+          "text": "Si acudimos al Libro divino y reflexionamos sobre aquellos versículos que fueron revelados acerca de quienes atribuyen mentira y calumnia a Dios (el Altísimo), el sentido de la declaración de la esposa del conquistador de Badr y Hunayn quedará claramente determinado, y la magnitud de su autoridad y firmeza durante el sermón de Fadak se plasmará nítidamente en la mente."
+        },
+        {
+          "type": "p",
+          "text": "Dios (el Altísimo), en diversos versículos del Sagrado Corán, ha presentado a quienes calumnian a Dios como las personas más injustas y ha dicho:"
+        },
+        {
+          "type": "p",
+          "text": "«فَمَنْ أَظْلَمُ مِمَّنِ افْتَرى عَلَى اللَّهِ كَذِباً»(۱)",
+          "footnotes": [
+            {
+              "ref": "1",
+              "text": "Sura al-Kahf: versículo 15."
+            }
+          ],
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Y en uno de estos versículos, tras exponer esta cuestión, da noticia de la falta de salvación de ellos y dice:",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "«وَ مَنْ أَظْلَمُ مِمَّنِ افْتَرى عَلَى اللَّهِ كَذِباً أَوْ كَذَّبَ بِآياتِهِ إِنَّهُ لا يُفْلِحُ الظَّالِمُونَ»(۲)",
+          "footnotes": [
+            {
+              "ref": "2",
+              "text": "Sura al-An‘ām: versículo 21."
+            }
+          ],
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Y en otro versículo da noticia del extravío y el descarrío de la gente por parte de estas personas, relata su ignorancia y su desconocimiento, los considera apartados de Su guía y dice:",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "«فَمَنْ أَظْلَمُ مِمَّنِ افْتَرى عَلَى اللَّهِ كَذِباً لِيُضِلَّ النَّاسَ بِغَيْرِ عِلْمٍ إِنَّ اللَّهَ لا يَهْدِي الْقَوْمَ الظَّالِمينَ»(۳)",
+          "footnotes": [
+            {
+              "ref": "3",
+              "text": "Sura al-An‘ām: versículo 144."
+            }
+          ],
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Y, por último, en otro versículo del Sagrado Corán, declara que, aunque estas personas sean invitadas al Islam, no estarán entre los bien guiados: «¿Y quién es más injusto que quien inventa una mentira contra Dios mientras es llamado al Islam? Y Dios no guía a la gente injusta».(4)",
+          "footnotes": [
+            {
+              "ref": "4",
+              "text": "Sura as-Saff: versículo 7."
+            }
+          ],
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "Sí; conforme a estos versículos, la esposa del Comandante de la Palabra, Fátima al-Zahra (la paz de Dios sea sobre ella), en el marco de una frase brevísima y concisa, hizo comprender a quienes son gente de reflexión que el falso pretendiente del califato se cuenta entre las personas más injustas, que jamás alcanzará la prosperidad y la salvación, que la raíz y el fundamento de sus actos se han cimentado sobre la ignorancia y la necedad, que persigue el extravío y la desviación de los demás, y que nunca alcanzará la guía, aun cuando sea invitado al Islam y se le muestre el camino recto."
+        },
+        {
+          "type": "p",
+          "text": "En verdad, ¡qué hermosa, precisa y calculada ha sido la exposición de las más importantes realidades relativas a la personalidad del hijo de Abu Quhafa (la maldición de Dios sea sobre él) en una sola frase brevísima y concisa salida de la lengua enjoyada de la Señora del Paraíso!, de modo que incluso muchos de quienes aquel día escuchaban sus palabras no lo advirtieron, y fue transmitida en forma cifrada a las personas expertas y poseedoras de pensamiento e intelecto, para que comprendieran la intención y el propósito de la Señora de la Casa de la Revelación divina."
+        }
+      ]
+    },
+    {
+      "id": "ch-039",
+      "title": "39- Comentario (18): Reflexión sobre la personalidad de Abu Bakr (2)",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20518",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Parte decimoctava: Una reflexión sobre la personalidad de Abu Bakr ibn Abi Quhafa (la maldición de Dios sea sobre él) a la luz de la declaración de Umm Abiha - 2"
+        },
+        {
+          "type": "p",
+          "text": "En las dos sesiones anteriores se expuso que la Señora de las mujeres del Paraíso, la Sagrada Fátima al-Zahra (la paz de Dios sea sobre ella), se dirigió a Abu Bakr ibn Abi Quhafa con un tono de menosprecio en su severo reproche, lo consideró persona de calumnia y lo censuró y amonestó con dureza. Para comprender sus palabras, examinamos algunos versículos del Sagrado Corán y en esta sección mencionaremos otros versículos."
+        },
+        {
+          "type": "p",
+          "text": "Dios (el Altísimo), en el Sagrado Corán, al considerar criminales a quienes calumnian a Dios, ha referido su falta de salvación y ha dicho:"
+        },
+        {
+          "type": "p",
+          "text": "«¿Quién es, pues, más injusto que quien inventa una mentira contra Dios o desmiente Sus versículos? Ciertamente, los criminales no prosperarán»(1)",
+          "footnotes": [
+            {
+              "ref": "1",
+              "text": "Sura Yūnus: versículo 17."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Y en otro versículo relata el doloroso castigo que sufrirán en el momento de morir y dice: ﴿¿Y quién es más injusto que quien inventa una mentira contra Dios... Y si pudieras ver cuando los injustos estén en las agonías de la muerte y los ángeles, con las manos extendidas, [les digan]: «¡Entregad vuestras almas! Hoy seréis retribuidos con un castigo humillante por lo que decíais contra Dios sin verdad y por mostraros altivos ante Sus signos»﴾"
+        },
+        {
+          "type": "p",
+          "text": "¿Quién es más injusto que quien inventa una mentira contra Dios...? Y si pudieras ver cuando estos injustos se hallen sumidos en las angustias de la muerte y los ángeles extiendan sus manos y les digan: «¡Entregad vuestras almas! Hoy, por las mentiras que atribuisteis a Dios y por la soberbia que mostrasteis ante Sus versículos, veréis un castigo humillante».(2)",
+          "footnotes": [
+            {
+              "ref": "2",
+              "text": "Sura al-An'am: versículo 93."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Y en otro versículo, además de exponer su castigo en el momento de morir, da noticia de su incredulidad y dice: ﴿¿Quién es más injusto que quien inventa una mentira contra Dios o desmiente Sus signos? A estos les alcanzará la parte que les corresponde de lo que está escrito [de los bienes y favores de este mundo], hasta que, cuando lleguen a ellos Nuestros enviados para tomar sus almas, digan: «¿Dónde está lo que invocabais fuera de Dios?». Dirán: «Se han extraviado lejos de nosotros». Y testificarán contra sí mismos que eran incrédulos﴾"
+        },
+        {
+          "type": "p",
+          "text": "¿Quién es más injusto que aquellas personas que inventan mentiras contra Dios, o desmienten Sus versículos? A ellos les alcanzará la parte que les ha sido decretada [de las gracias y dones de este mundo], hasta que, cuando Nuestros enviados [los ángeles que toman las almas] acudan a ellos y les arrebaten la vida, les preguntarán: «¿Dónde están aquellos a quienes invocabais fuera de Dios [por qué no vienen en vuestra ayuda]?». Ellos dirán: «Todos se han extraviado [y se han alejado de nosotros]». Sí; testificarán contra sí mismos que eran incrédulos.(3)",
+          "footnotes": [
+            {
+              "ref": "3",
+              "text": "Sura al-A'raf: versículo 37."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Y, por último, la cúspide de la palabra divina respecto de quienes atribuyen mentiras al sagrado ámbito de la Señoría se halla en que Dios (el Altísimo) ha dado noticia de la rendición de cuentas de su expediente en el Día de la Resurrección, ha dirigido contra ellos Su maldición y Su reprobación, y ha dicho: «¿Y quién es más injusto que quien inventa una mentira contra Dios? Ésos serán presentados ante su Señor, y los testigos dirán: “Éstos son los que mintieron contra su Señor”. ¿Acaso no recae la maldición de Dios sobre los injustos?» (4)",
+          "footnotes": [
+            {
+              "ref": "4",
+              "text": "Sura Hud: versículo 18."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Sí, y este es el mensaje que puede extraerse de las contundentes palabras de la esposa del Conquistador de Badr y Hunayn, Su Santidad Fátima la Purísima (paz sea sobre ella), en la mezquita del Profeta y en su discurso dirigido al primero de los opresores de los derechos de los Ahl al-Bayt (la Familia del Profeta) de la Inmaculada Pureza."
+        }
+      ]
+    },
+    {
+      "id": "ch-040",
+      "title": "40- Comentario (19): ¿Por qué habéis echado el Corán a vuestras espaldas?",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20543",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La esposa del Conquistador de Badr y Hunayn, Su Santidad Fátima la Purísima (paz sea sobre ella), después de haber reprendido y censurado severamente a Abū Bakr ibn Abī Quḥāfa (la maldición de Dios sea sobre él) por su calumnia contra Dios, el Altísimo, no lo consideró digno de seguir siendo destinatario directo de su palabra; por ello dirigió su discurso a las personas presentes en la mezquita, pero una vez más con tono de reproche y censura..."
+        },
+        {
+          "type": "p",
+          "text": "La Señora de la Casa de la Revelación divina reprendió de nuevo con severidad a aquellas gentes que habían apostatado de la religión y se habían desviado de la verdad y de la realidad, y las censuró duramente por haber arrojado a sus espaldas el Libro esclarecedor de Dios, y dijo: «¿Acaso de manera deliberada habéis abandonado el Libro de Dios y lo habéis arrojado detrás de vuestras espaldas?»."
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso de manera deliberada habéis abandonado el Libro divino y lo habéis arrojado detrás de vuestras espaldas?"
+        },
+        {
+          "type": "p",
+          "text": "Sí; la esposa del Comandante de la Palabra, Su Santidad Fátima la Purísima (paz sea sobre ella), con estas palabras suyas proclamó ante el mundo que los jefes de la Saqīfa, quienes con el lema «el Libro de Dios nos basta»(1) impidieron que el noble Mensajero del Islam escribiera su última voluntad en una hoja de papel,",
+          "footnotes": [
+            {
+              "ref": "1",
+              "text": "Al-Amālī, Shaykh al-Mufīd: p. 36."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Y después de ello, los acusaron de decir desvaríos; no prestaron la menor atención ni consideración al glorioso Sagrado Corán, y este lema suyo no era sino producto del engaño y la astucia. Y este inapropiado proceder de ellos facilitó el terreno para que, a lo largo de mil cuatrocientos años de historia del Islam, algunas personas se atrevieran, al volver la espalda al Sagrado Corán frente a los Ahl al-Bayt (la Familia del Profeta) (paz sea sobre ellos), a osar tanto contra el Sagrado Corán como a usurpar y saquear los derechos de aquellas sagradas personas. Y, por desgracia, con esta conducta tan fea y satánica, se cometió una afrenta contra las dos grandes confianzas que habían sido encomendadas a la comunidad por el Mensajero de Dios (paz y bendiciones sobre él y los suyos), y en la práctica fueron apartadas del escenario de la vida de la gente."
+        },
+        {
+          "type": "p",
+          "text": "Y esto significa una oposición total a las enseñanzas de la revelación divina. Y ¡qué feo y vergonzoso es el obrar de aquellos hombres indignos que se hunden en tal grado de desventura y extravío que se atreven a levantarse en completa oposición a los mandatos de Dios (el Altísimo) y de Su purificado Mensajero! Y ¡ay, y mil veces ay, de que la falta de atención a los Dos Pesos Pesados, que constituye la mayor calamidad de los jefes de la Saqifa y de sus seguidores, haya atrapado hoy también a algunos de quienes pretenden seguir a los Ahl al-Bayt (la Familia del Profeta), gentes de la infalibilidad y la pureza!"
+        },
+        {
+          "type": "p",
+          "text": "Sí; en este caótico bazar del fin de los tiempos, que es la época del cribado de los chiitas, un grupo de ellos, con una inclinación hacia creencias desviadas tomadas de los pensamientos de los descarriados y alejados del recinto de la imamate y la wilāya, se ha apartado de las enseñanzas reveladas tomadas del Sagrado Corán y la ‘Itra, y se ha inclinado hacia teorías presentadas por personas no vinculadas a los Dos Pesos Pesados; esas mismas personas cuyo error y equivocación en sus ideas y en sus obras es manifiestamente evidente y en quienes no hay ninguna confianza. ¡Ojalá supieran estos individuos que, con este gravísimo error que han cometido, se han condenado a sí mismos a la desdicha de este mundo y del otro!"
+        },
+        {
+          "type": "p",
+          "text": "Fuentes y referencias:"
+        },
+        {
+          "type": "p",
+          "text": "Nahj al-Ḥaqq wa Kashf al-Ṣidq: p. 273."
+        },
+        {
+          "type": "p",
+          "text": "Manāqib Āl Abī Ṭālib (paz sea sobre él), vol. 1, p. 236."
+        },
+        {
+          "type": "p",
+          "text": "al-Mustarshid fī Imāmat ʿAlī b. Abī Ṭālib (paz sea sobre él), p. 681."
+        }
+      ]
+    },
+    {
+      "id": "ch-041",
+      "title": "41- Comentario (20): ¿Con qué prueba y argumento?",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20559",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La esposa del conquistador de Badr y Ḥunayn, Su Santidad Fāṭima la Purísima (paz sea sobre ella), en su demanda de justicia contra los usurpadores del califato y los opresores de los Ahl al-Bayt (la Familia del Profeta) del purificado Mensajero del Islam (paz y bendiciones sobre él y los suyos), para reivindicar sus derechos arrebatados, apoyándose en diversos versículos del Sagrado Corán relativos a la herencia y la sucesión, les arrebató toda posibilidad de una defensa jurídicamente aceptable y demostró ante el mundo que los dirigentes del golpe de Saqīfa y sus seguidores habían dado la espalda al Libro divino y no tenían para sus actos ninguna prueba ni argumento."
+        },
+        {
+          "type": "p",
+          "text": "La esposa del Comandante de la elocuencia, Fāṭima la Purísima, continuando sus palabras, se dirigió a los presentes en la mezquita del Profeta y dijo: «¿Acaso habéis arrojado conscientemente y de modo deliberado el Libro de Dios a vuestras espaldas y os habéis apartado de él, cuando Él dice:"
+        },
+        {
+          "type": "p",
+          "text": "El profeta Sulaymān heredó de su padre Dāwūd (paz sea sobre ellos): “Y Sulaymān heredó a Dāwūd”»(1)",
+          "footnotes": [
+            {
+              "ref": "1",
+              "text": "Sura al-Naml: versículo 16."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Y allí, donde relata la historia de Yahya, hijo de Zakariyya (paz sea sobre ellos), dice: «Concédeme, de Tu parte, un heredero que me herede a mí y herede de la familia de Ya'qub». Zakariyya suplicó a su Señor: «Concédeme, de Tu parte, un hijo que herede de mí y de la familia de Ya'qub». (2)",
+          "footnotes": [
+            {
+              "ref": "2",
+              "text": "Sura Maryam: versículos 5 y 6."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Y en otro lugar dice: según la ley del Libro divino, «y los parientes consanguíneos tienen mayor derecho unos respecto de otros en el Libro de Dios. Los parientes, en la herencia, tienen preferencia unos sobre otros». (3)",
+          "footnotes": [
+            {
+              "ref": "3",
+              "text": "Sura al-Anfal: versículo 75, y Sura al-Ahzab: versículo 6."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Y en otro versículo dice: «Dios os prescribe respecto de vuestros hijos: al varón le corresponde la porción de dos mujeres. Dios os ordena, en lo relativo a los derechos de vuestros hijos, que los varones tengan una porción doble que la de las hijas». (4)",
+          "footnotes": [
+            {
+              "ref": "4",
+              "text": "Sura al-Nisa: versículo 11."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Y entonces hicieron referencia a la orden de Dios (el Altísimo) de velar por la situación de los parientes cercanos y allegados, y dijeron: y en otro lugar dice: «Si alguien deja bienes, debe hacer testamento a favor de sus padres y de sus parientes cercanos, de manera justa; esto es un deber para los piadosos».(5)",
+          "footnotes": [
+            {
+              "ref": "5",
+              "text": "Sura al-Baqara: versículo 180."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Sí; y esta es la cumbre del distanciamiento de la comunidad del Islam de la Palabra divina y de su abandono, hasta el punto de que un asunto tan evidente como la cuestión de la herencia, sobre la cual dan testimonio versículos diversos y cuyas normas han sido expuestas con precisión, es dejado de lado por ellos con toda facilidad; y lo que en esto es motivo de profundo pesar y aflicción es que las mismas personas que, con el lema «nos basta el Libro de Dios», se permitieron atreverse contra la sagrada persona del Profeta purísimo del Islam e impedirle su última voluntad, cuando llegó el turno de los versículos divinos y de la Palabra del Creador (el Altísimo), fabricando un hadiz en su nombre, impidieron la aplicación de la ley divina en materia de herencia; y esta es la relación directa entre la enemistad hacia el Mensajero de Dios (paz y bendiciones sobre él y los suyos) y el abandono de la Palabra de Dios (el Altísimo), que cometen los criminales y los pecadores, y"
+        },
+        {
+          "type": "p",
+          "text": "قالَ الرَّسُولُ يا رَبِّ إِنَّ قَوْمِي اتَّخَذُوا هذَا الْقُرْآنَ مَهْجُوراً وَ كَذلِكَ جَعَلْنا لِكُلِّ نَبِيٍّ عَدُوًّا مِنَ الْمُجْرِمينَ.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Y el Profeta expuso: «¡Señor mío! Ciertamente mi pueblo ha abandonado el Sagrado Corán; y así hemos puesto para todo profeta un enemigo de entre los criminales».(6)",
+          "footnotes": [
+            {
+              "ref": "6",
+              "text": "Sura al-Furqān: versículo 30."
+            }
+          ],
+          "trans_of_prev": true
+        }
+      ]
+    },
+    {
+      "id": "ch-042",
+      "title": "42- Comentario (21): Preguntas infundadas sobre la herencia de los profetas",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20573",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La madre de su padre, Fátima la Purísima (paz sea sobre ella); después de haber demostrado, mediante la argumentación con los versículos del Sagrado Corán, el error y la falsa pretensión de los jefes y dirigentes del golpe de Saqifa respecto a la herencia del Noble Profeta (paz y bendiciones sobre él y los suyos), con un tono contundente reprendió nuevamente a los presentes en la mezquita del Profeta y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "«¡¿Acaso, según vuestra vana conjetura, no hay para mí ninguna parte ni porción de la herencia de mi padre?! ¿Acaso Dios ha revelado sobre vosotros un versículo específico por el cual haya excluido a mi padre de esta ley general y lo haya exceptuado de ella? ¿O es que sostenéis que mi padre y yo no seguimos una misma religión y que, como yo no profeso su religión, no tengo derecho alguno? ¿O acaso pretendéis que vosotros conocéis mejor que mi padre y el hijo de su tío lo general y lo particular del Sagrado Corán?»"
+        },
+        {
+          "type": "p",
+          "text": "Como se observa, la Señora de las mujeres del Paraíso, Fāṭima al-Zahrāʾ, con la argumentación tan lógica y sólida que presentó, privó al bando contrario de toda posibilidad de defensa y de respuesta admisible, y los descalificó por completo en el terreno del debate y la discusión. Teniendo en cuenta que, según la ley islámica, todo hijo hereda de sus padres, salvo que haya salido de la religión del Islam."
+        },
+        {
+          "type": "p",
+          "text": "Bībī-yi Du ʿĀlam les pregunta: «¿Acaso me consideráis fuera de la religión de mi padre, para que así juzguéis sobre mí?»"
+        },
+        {
+          "type": "p",
+          "text": "Sí; y cuán doloroso y lamentable es que la comunidad ingrata que se proclama musulmana haya llevado su situación a tal grado de decadencia y bajeza que haya obligado a la Señora de las mujeres del Paraíso —a quien Dios (el Altísimo), en el versículo de la Purificación, ha dado testimonio de pureza absoluta— a plantear semejante pregunta sobre sí misma."
+        },
+        {
+          "type": "p",
+          "text": "Si, conforme al testimonio de Dios (el Altísimo), Fátima la Purísima (paz sea sobre ella) está libre de toda impureza, y conforme a la palabra del Noble Mensajero del Islam, ella posee el honor de ser la señora de las mujeres del Paraíso, entonces queda claro que quienes se colocaron en el frente opuesto a ella están afectados por la impureza, la suciedad y la contaminación esencial, y que, al atreverse a usurpar los derechos primordiales de la señora de las mujeres del Paraíso, se han hecho merecedores del fuego abrasador de Dios."
+        },
+        {
+          "type": "p",
+          "text": "Y ¿cómo no habría de ser así, cuando ellos, con las numerosas injusticias y opresiones que cometieron contra ella, provocaron su ira y su cólera, la cual, conforme a la palabra del Noble Mensajero del Islam (paz y bendiciones sobre él y los suyos), conlleva la ira de Dios y de Su Mensajero?"
+        }
+      ]
+    },
+    {
+      "id": "ch-043",
+      "title": "43- Comentario (22): Castigo eterno esperando a los opresores",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20599",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sección vigésima segunda: Un castigo humillante y eterno aguarda a los injustos."
+        },
+        {
+          "type": "p",
+          "text": "La esposa del conquistador de Badr y Hunayn, Fátima la Purísima (paz sea sobre ella); después de haber demostrado la veracidad de su pretensión con su firme y sólida argumentación, y de haber considerado la pretensión de los dirigentes del golpe de Saqifa respecto a la herencia del Noble Profeta (paz y bendiciones sobre él y los suyos) contraria a la palabra de Dios (el Altísimo) en el Sagrado Corán, dirigió su severa reprensión al primer usurpador del califato y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "«[Siendo así], quédate pues con Fadak [y no sueltes jamás la montura del califato]; pues está ensillada y lista para ser cabalgada, hasta que en el Día de la Resurrección te encuentre [y se queje de ti]; y ¡qué excelente juez es Dios (el Altísimo)!; y el que irá al frente de esta reclamación y su guía será Muhammad al-Mustafá.»"
+        },
+        {
+          "type": "p",
+          "text": "«Pues la cita de nuestro encuentro [el tribunal de la justicia divina] será en el Día de la Resurrección, donde los seguidores de la falsedad estarán en la perdición; pero en ese día el arrepentimiento no será de provecho. [Sí, conforme al mandato de Dios (el Altísimo),] para cada cosa hay un plazo determinado, y pronto verás sobre quién desciende un castigo humillante y a quién le alcanza un castigo perdurable!». "
+        },
+        {
+          "type": "p",
+          "text": "Sí, la señora de las mujeres del Paraíso, la señora Fátima al-Tahir, en su discurso contundente y ardiente dirigido al usurpador del califato, recordó, en unas pocas frases muy breves y concisas, verdades sumamente importantes y profundas, cada una de las cuales bastaría por sí sola para dejarlo en evidencia."
+        },
+        {
+          "type": "p",
+          "text": "Sí, ella declaró con absoluta claridad que el juez y árbitro de la causa interpuesta por la queja contra los opresores de los derechos de los Ahl al-Bayt (la Familia del Profeta) de la infalibilidad y la pureza (paz sea sobre ellos) —la cual se sustanciará en el Día de la Resurrección a raíz de la querella del propio y elegido Profeta Final (paz y bendiciones sobre él y los suyos)— será Dios, el Altísimo; lo cual pone de manifiesto la magnitud de este gran y espantoso crimen ante Dios, el Vengador, el Irresistible, cuya revisión será reclamada por el Noble Mensajero y cuyo seguimiento ocupará un lugar primordial en su programa...?!"
+        },
+        {
+          "type": "p",
+          "text": "Sí, el juez y árbitro de este expediente será la sacratísima Esencia del Señor, Quien emitirá la sentencia más severa contra los opresores de los derechos de los Ahl al-Bayt (la Familia del Profeta), la gente de la infalibilidad y la pureza (paz sea sobre ellos), y los hará caer en el más duro de los castigos:"
+        },
+        {
+          "type": "p",
+          "text": "﴿فَيَوْمَئِذٍ لا يُعَذِّبُ عَذابَهُ أَحَدٌ وَ لا يُوثِقُ وَثاقَهُ أَحَدٌ﴾.",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "En ese día, nadie castigará como Él castiga, y nadie encadenará como Él encadena (sura al-Fajr: versículos 25 y 26).",
+          "trans_of_prev": true
+        }
+      ]
+    },
+    {
+      "id": "ch-044",
+      "title": "44- Comentario (23): Pedido de auxilio a los Ansar",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20625",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La esposa del conquistador de Badr y Hunayn, la señora Fátima al-Tahir (paz sea sobre ella), en la continuación de sus palabras, dirigió su discurso al grupo de los Ansar y, pidiendo de ellos auxilio y socorro, dijo:"
+        },
+        {
+          "type": "p",
+          "text": "«¡Oh conjunto de jóvenes nobles, brazos vigorosos de la comunidad y auxiliadores del Islam! ¿Qué es esta desconsideración que se comete contra mi derecho?»"
+        },
+        {
+          "type": "p",
+          "text": "¡Oh grupo de hombres caballerosos, brazos poderosos de la religión divina y defensores del Islam! ¿Qué es esta negligencia que practicáis respecto a mi derecho y por qué os habéis adormecido de tal modo que no apartáis de mí la opresión del opresor?"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso el Mensajero de Dios (paz y bendiciones sobre él y los suyos) no era mi padre, quien decía: «La dignidad de una persona se preserva mediante el respeto a sus hijos»?"
+        },
+        {
+          "type": "p",
+          "text": "La señora de las mujeres del Paraíso, Fátima al-Zahra al-Tahir, al pronunciar sus palabras dirigiéndose a los Ansar, recordando su rango y posición ante el Mensajero de Dios y evocando sus enfáticas recomendaciones respecto de su único recuerdo, quiso realizar su último esfuerzo por devolverles el espíritu de humanidad, para que, aceptando el derecho y la verdad, pudieran reencontrar el camino de su guía —que habían perdido tras la dolorosa pérdida del Mensajero de Dios— y salvarse de la perdición en la vida de este mundo y en la otra."
+        },
+        {
+          "type": "p",
+          "text": "Pero..."
+        },
+        {
+          "type": "p",
+          "text": "Ay, y mil veces ay, que la desdicha de aquel pueblo infortunado había llegado a su grado extremo y su castigo en este mundo y en el otro se había hecho ineludible. Por ello, las palabras de la Señora de los dos mundos no produjeron en ellos el más mínimo efecto ni los despertaron del sueño de negligencia en que habían caído."
+        }
+      ]
+    },
+    {
+      "id": "ch-045",
+      "title": "45- Comentario (24): La prisa de los Ansar hacia el extravío",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20653",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Umm Abiha, la señora Fátima al-Tahir (paz sea sobre ella), en la continuación de sus palabras dirigidas al grupo de los Ansar, los reprochó severamente por su rápido desvío del derecho y la verdad, y dijo: ¡Con qué prontitud y celeridad habéis introducido una innovación y, sin demora, os habéis dormido en la negligencia!; siendo así que podéis atender mi petición y tenéis la fuerza para llevar a cabo lo que pretendo [entonces, ¿por qué sois negligentes y no respondéis a mi llamado justo?]."
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso decís que Mahoma (paz y bendiciones sobre él y los suyos) ha muerto [y que con su muerte todo ha terminado, sus huellas se borrarán y su familia ya no tiene lugar alguno]?"
+        },
+        {
+          "type": "p",
+          "text": "Como se observa, la señora de las mujeres del Paraíso, Fátima la Purísima, en una frase muy breve y concisa dirigida a los Ansar, descorrió el velo de una verdad sumamente importante y amarga y la dejó registrada para siempre en las páginas de la historia;"
+        },
+        {
+          "type": "p",
+          "text": "para que todo aquel que, a lo largo de las eras y los siglos sucesivos, venga al mundo y busque la verdad y la rectitud, sepa que la comunidad islámica, tras la pérdida de su Profeta de sublime rango, se alejó rápidamente de la senda de la guía de la cual él era el timonel y por cuya consolidación había soportado numerosas fatigas; consideró su pérdida como el inicio de un nuevo capítulo en su vida y tuvo por concluido todo con su ausencia de entre ellos."
+        },
+        {
+          "type": "p",
+          "text": "Esta revelación de la Dama del Paraíso es, en realidad, la exégesis y la expresión del mandato de Dios, el Altísimo, en el Sagrado Corán, donde, dirigiéndose a la comunidad islámica, dice: «Mahoma no es sino un Mensajero; antes de él pasaron otros mensajeros. ¿Acaso, si él muere o es matado, volveréis sobre vuestros talones? Y quien retroceda sobre sus talones no perjudicará en nada a Dios, y Dios recompensará pronto a los agradecidos»."
+        },
+        {
+          "type": "p",
+          "text": "Mahoma no es sino un Mensajero de Dios, y antes de él hubo también otros mensajeros. ¿Acaso si él muere o es asesinado, vosotros retrocederéis [y abandonaréis el Islam para volver a la Era de la Ignorancia y a la incredulidad]? Quien retroceda, jamás causará daño alguno a Dios, y Dios pronto recompensará a los agradecidos [y a los que perseveran]."
+        },
+        {
+          "type": "p",
+          "text": "(sura Al Imran: versículo 144)"
+        }
+      ]
+    },
+    {
+      "id": "ch-046",
+      "title": "46- Comentario (25): Consecuencias de la pérdida del Mensajero de Dios",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20685",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Umm Abīhā, Fāṭima al-Aṭhar (paz sea sobre ella); en la continuación de sus palabras, aludió al doloroso suceso del martirio del Mensajero purificado del Islam (paz y bendiciones sobre él y los suyos) y dijo:"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso decís que Muḥammad ha partido de este mundo [y que con su muerte todo ha llegado a su fin]? ¡No, jamás!; antes bien, su pérdida es un suceso y una calamidad de suma gravedad y una tragedia inmensamente grande para el mundo del Islam, cuya brecha se ensancha cada día y cuya fractura se hace más extensa, de tal modo que volver a unirlas se ha vuelto difícil."
+        },
+        {
+          "type": "p",
+          "text": "Con su pérdida, la tierra se oscureció y las estrellas perdieron su fulgor ante su calamidad, las esperanzas se desbarataron y las montañas se estremecieron; el sagrado recinto de aquel gran personaje fue pisoteado y, con su muerte, su inviolabilidad quedó quebrantada."
+        },
+        {
+          "type": "p",
+          "text": "¡Por Dios que juro que su pérdida fue una calamidad tan inmensa y una desgracia tan grandiosa que ni hasta ahora ha ocurrido una calamidad semejante ni ocurrirá en el futuro!"
+        },
+        {
+          "type": "p",
+          "text": "Como se observa, la señora de las mujeres del Paraíso, Fāṭima al-Aṭhar (paz sea sobre ella), con la expresión de frases enigmáticas, dio testimonio de la agitación de la época tras el martirio del noble Profeta y anunció a la comunidad apartada de la verdad y desviada, aparentemente musulmana, una situación sumamente adversa y calamitosa."
+        },
+        {
+          "type": "p",
+          "text": "Aunque quienes en aquel día prestaban oído a las palabras de la Señora del Paraíso jamás pudieron alcanzar la profundidad de su discurso, no pasó mucho tiempo hasta que contemplaron con sus propios ojos una situación y unas circunstancias sumamente caóticas, cuya descripción escapa incluso a la capacidad de las personas más pacientes."
+        },
+        {
+          "type": "p",
+          "text": "¿Cómo se puede consignar en las páginas del papel o relatar a alguien la inmensa calamidad que un individuo tan vil como al-Ḥajjāj b. Yūsuf al-Thaqafī hizo caer sobre ellos?"
+        },
+        {
+          "type": "p",
+          "text": "¿O acaso ha mencionado o sometido a estudio e indagación los crímenes que los soldados del nieto de Hind, la devoradora de hígados, Yazid ibn Mu'awiya (que la maldición y el abismo caigan sobre ambos), infligieron a la gente de Medina?"
+        },
+        {
+          "type": "p",
+          "text": "¡Y cuán bellamente el tiempo tomó venganza de esta gente ingrata e injusta y los hundió en el polvo de la humillación y la desdicha! Pues quienes fueron objeto de la agresión de los soldados de Yazid el bastardo eran los hijos de esos mismos individuos de bajeza e ingratitud que dejaron sin respuesta el clamor de la opresión de la Dama del Paraíso y, con su silencio ante los crímenes de los criminales de Saqifa y su apoyo a los líderes del golpe de Saqifa, proporcionaron el terreno para la osadía contra ella."
+        },
+        {
+          "type": "p",
+          "text": "¡Sí!; en el crimen que les infligieron los soldados de Yazīd el maldito, su honor quedó lícito para los soldados transgresores de Yazīd el maldito durante tres días consecutivos, y durante tres días consecutivos sus mujeres y sus hijas fueron objeto de agresión y..."
+        }
+      ]
+    },
+    {
+      "id": "ch-047",
+      "title": "47- Comentario (26): El llamado del Corán en medio de la comunidad",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q1:20710",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La esposa del vencedor de Badr y Hunayn, Fátima la Purísima (paz sea sobre ella), en la continuación de sus palabras, se remitió al Sagrado Corán y dijo: el Libro de Dios (el Altísimo) era recitado en vuestras moradas, mañana y tarde, en voz alta y en voz baja, de manera constante, y os proclamaba que los profetas anteriores también, antes del Profeta del Islam, se habían enfrentado a la muerte; pues la muerte es un decreto definitivo y una voluntad divina inmutable:"
+        },
+        {
+          "type": "p",
+          "text": "﴿وَ ما مُحَمَّدٌ إِلاَّ رَسُولٌ قَدْ خَلَتْ مِنْ قَبْلِهِ الرُّسُلُ أَ فَإِنْ ماتَ أَوْ قُتِلَ انْقَلَبْتُمْ عَلى أَعْقابِكُمْ وَ مَنْ يَنْقَلِبْ عَلى عَقِبَيْهِ فَلَنْ يَضُرَّ اللَّهَ شَيْئاً وَ سَيَجْزِي اللَّهُ الشَّاكِرينَ﴾ (سوره آل عمران: آیه ۱۴۴).",
+          "quote_lang": "ar"
+        },
+        {
+          "type": "p",
+          "text": "Sí, Dios (el Altísimo) dice: «Muḥammad (paz y bendiciones sobre él y los suyos) es el enviado de Dios, antes del cual vinieron y partieron otros mensajeros. ¿Acaso, si él muere o es asesinado, regresaréis a la religión de vuestros antepasados? ¡Pero sabed que quien regrese al pasado no causará daño alguno a Dios, y Dios pronto dará una bella recompensa a los agradecidos!».",
+          "trans_of_prev": true
+        },
+        {
+          "type": "p",
+          "text": "La esposa del Comandante de la Palabra, en unas frases sumamente breves y concisas, recordó a la comunidad islámica verdades profundísimas y, con las frases más cortas, retrató todo su carácter de la manera más bella posible y lo dio a conocer al mundo."
+        },
+        {
+          "type": "p",
+          "text": "La primera mártir defensora del sagrado recinto de la revelación divina, Fāṭima al-Zahrāʾ (paz sea sobre ella), después de haber expuesto sus derechos, fundamentó sus palabras en la palabra de Dios y presentó el Sagrado Corán como testigo de la veracidad de su alegato, y les declaró: ese Sagrado Corán que se recita en vuestros hogares mañana y noche dice lo mismo que yo he expresado."
+        },
+        {
+          "type": "p",
+          "text": "Con esta declaración suya, anunció de la mejor manera posible al mundo acerca de aquellas personas apartadas de la religión que la relación de los seguidores del golpe que pretendían ser musulmanes con el Sagrado Corán se limitaba a su lectura y recitación, y que estaban sumamente alejados de sus nobles enseñanzas y de la práctica de ellas. La misma plaga sumamente nociva y peligrosa que, lamentablemente, aún existe en las sociedades que se pretenden islámicas."
+        },
+        {
+          "type": "p",
+          "text": "Sí; la Dama del Paraíso, con esta aclaración suya, proclamó a las conciencias puras y buscadoras de la verdad esta realidad sumamente amarga: que la comunidad islámica no solo expulsó de entre sí a los Ahl al-Bayt (la Familia del Profeta) del Noble Profeta (paz y bendiciones sobre él y los suyos) y los abandonó, sino que también rechazó en la práctica el Sagrado Corán y lo arrojó a sus espaldas;"
+        },
+        {
+          "type": "p",
+          "text": "Y de estas declaraciones suyas se deduce que la consigna «Nos basta el Libro de Dios» no fue, por parte de ellos, más que un ardid y un engaño, expresado para confinar en sus hogares a los Ahl al-Bayt (la Familia del Profeta) del Profeta noble (paz y bendiciones sobre él y los suyos). La misma acción que, algunos años después, fue llevada a cabo en el ejército de Mu'awiya ibn Abi Sufyan (que la maldición de Dios sea sobre ambos) al alzar los Coranes en las puntas de las lanzas."
+        },
+        {
+          "type": "p",
+          "text": "Y ahora nos incumbe dirigir nuestro esfuerzo y nuestra diligencia a dar entrada al Sagrado Corán en nuestras vidas y a tomarlo como modelo nuestro junto a las enseñanzas de los Ahl al-Bayt (la Familia del Profeta) de la infalibilidad y la pureza (paz sea sobre ellos); pues solo así habremos respondido al llamado del Mensajero de Dios purificado del Islam en relación con estas dos preciosas joyas, y por este medio habremos asegurado nuestra felicidad en este mundo y en el otro."
+        }
+      ]
+    }
+  ],
+  "title": "El clamor de reivindicación de la Dama del Paraíso en el Sermón de Fadak (junto con el texto y la traducción del Sermón de Fadak)"
+}
