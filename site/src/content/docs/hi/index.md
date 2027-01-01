@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "जन्नत की महिला का ख़ुत्बा-ए-फ़दकिया में न्याय की पुकार (ख़ुत्बा-ए-फ़दक के मूलपाठ और अनुवाद सहित)"
-  tagline: "47 अध्याय · 0 मुद्रित पृष्ठ · 24 टिप्पणियाँ"
+  tagline: "47 अध्याय · 0 मुद्रित पृष्ठ · 0 टिप्पणियाँ"
   actions:
     - text: EPUB डाउनलोड करें
       link: https://github.com/OpenShiaLib/faryad-dadkhahi-khutba-fadak/releases/latest/download/faryad-dadkhahi-khutba-fadak-hi.epub

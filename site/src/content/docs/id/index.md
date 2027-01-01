@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Seruan Tuntutan Keadilan Nyonya Surga dalam Khutbah Fadakiyyah (Beserta Teks dan Terjemahan Khutbah Fadak)"
-  tagline: "47 bab · 0 halaman cetak · 24 catatan"
+  tagline: "47 bab · 0 halaman cetak · 0 catatan"
   actions:
     - text: Unduh EPUB
       link: https://github.com/OpenShiaLib/faryad-dadkhahi-khutba-fadak/releases/latest/download/faryad-dadkhahi-khutba-fadak-id.epub

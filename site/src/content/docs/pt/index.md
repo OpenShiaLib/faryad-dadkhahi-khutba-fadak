@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "O Clamor por Justiça da Senhora do Paraíso no Sermão de Fadak (acompanhado do texto e da tradução do Sermão de Fadak)"
-  tagline: "47 capítulos · 0 páginas impressas · 24 notas"
+  tagline: "47 capítulos · 0 páginas impressas · 0 notas"
   actions:
     - text: Baixar EPUB
       link: https://github.com/OpenShiaLib/faryad-dadkhahi-khutba-fadak/releases/latest/download/faryad-dadkhahi-khutba-fadak-pt.epub

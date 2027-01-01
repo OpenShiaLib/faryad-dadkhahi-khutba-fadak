@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Вопль правдоискательства Госпожи Рая в Фадакийской проповеди (вместе с текстом и переводом проповеди Фадак)"
-  tagline: "47 глав · 0 страниц печатного издания · 24 сносок"
+  tagline: "47 глав · 0 страниц печатного издания · 0 сносок"
   actions:
     - text: Скачать EPUB
       link: https://github.com/OpenShiaLib/faryad-dadkhahi-khutba-fadak/releases/latest/download/faryad-dadkhahi-khutba-fadak-ru.epub

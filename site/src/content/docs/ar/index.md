@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "صرخة استغاثة سيدة الجنة في الخطبة الفدكية (مع نص الخطبة الفدكية وترجمتها)"
-  tagline: "47 فصلاً · 0 صفحة طباعية · 24 حاشية"
+  tagline: "47 فصلاً · 0 صفحة طباعية · 0 حاشية"
   actions:
     - text: تنزيل EPUB
       link: https://github.com/OpenShiaLib/faryad-dadkhahi-khutba-fadak/releases/latest/download/faryad-dadkhahi-khutba-fadak-ar.epub

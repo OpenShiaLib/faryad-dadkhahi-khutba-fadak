@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "El clamor de reivindicación de la Dama del Paraíso en el Sermón de Fadak (junto con el texto y la traducción del Sermón de Fadak)"
-  tagline: "47 capítulos · 0 páginas impresas · 24 notas"
+  tagline: "47 capítulos · 0 páginas impresas · 0 notas"
   actions:
     - text: Descargar EPUB
       link: https://github.com/OpenShiaLib/faryad-dadkhahi-khutba-fadak/releases/latest/download/faryad-dadkhahi-khutba-fadak-es.epub

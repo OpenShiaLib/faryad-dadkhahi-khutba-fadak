@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "فریاد دادخواهی بانوی بهشت در خطبه فدکیّه (به همراه متن و ترجمهٔ خطبهٔ فدک)"
-  tagline: "47 فصل · 0 صفحهٔ چاپی · 24 پاورقی"
+  tagline: "47 فصل · 0 صفحهٔ چاپی · 0 پاورقی"
   actions:
     - text: دانلود EPUB
       link: https://github.com/OpenShiaLib/faryad-dadkhahi-khutba-fadak/releases/latest/download/faryad-dadkhahi-khutba-fadak-fa.epub
@@ -85,7 +85,7 @@ hero:
     <li><a class="eshia-toc-link" href="./039-ch-039/"><span class="eshia-toc-num">39</span><span class="eshia-toc-title">۳۹- شرح خطبه (۱۸): تأملی در شخصیت ابوبکر (۲)</span></a></li>
     <li><a class="eshia-toc-link" href="./040-ch-040/"><span class="eshia-toc-num">40</span><span class="eshia-toc-title">۴۰- شرح خطبه (۱۹): چرا قرآن را پشت سر افکنده‌اید؟</span></a></li>
     <li><a class="eshia-toc-link" href="./041-ch-041/"><span class="eshia-toc-num">41</span><span class="eshia-toc-title">۴۱- شرح خطبه (۲۰): به کدامین دلیل و برهان؟</span></a></li>
-    <li><a class="eshia-toc-link" href="./042-ch-042/"><span class="eshia-toc-num">42</span><span class="eshia-toc-title">۴۲- شرح خطبه (۲۱): پرسش‌های بی‌دلیل دربارهٔ ارث انبیا</span></a></li>
+    <li><a class="eshia-toc-link" href="./042-ch-042/"><span class="eshia-toc-num">42</span><span class="eshia-toc-title">۴۲- شرح خطبه (۲۱): پرسش‌های بی‌دلیل در بارهٔ ارث انبیا</span></a></li>
     <li><a class="eshia-toc-link" href="./043-ch-043/"><span class="eshia-toc-num">43</span><span class="eshia-toc-title">۴۳- شرح خطبه (۲۲): عذاب جاویدان در انتظار ستمگران</span></a></li>
     <li><a class="eshia-toc-link" href="./044-ch-044/"><span class="eshia-toc-num">44</span><span class="eshia-toc-title">۴۴- شرح خطبه (۲۳): طلب یاری از انصار</span></a></li>
     <li><a class="eshia-toc-link" href="./045-ch-045/"><span class="eshia-toc-num">45</span><span class="eshia-toc-title">۴۵- شرح خطبه (۲۴): شتاب انصار در رفتن به بیراهه</span></a></li>

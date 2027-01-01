@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "楽園の貴婦人のファダク説教における正義の叫び(ファダク説教の本文と訳を付す)"
-  tagline: "47 章 · 0 印刷ページ · 24 注"
+  tagline: "47 章 · 0 印刷ページ · 0 注"
   actions:
     - text: EPUBをダウンロード
       link: https://github.com/OpenShiaLib/faryad-dadkhahi-khutba-fadak/releases/latest/download/faryad-dadkhahi-khutba-fadak-ja.epub

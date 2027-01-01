@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Le cri de revendication de la Dame du Paradis dans le sermon de Fadak (avec le texte et la traduction du sermon de Fadak)"
-  tagline: "47 chapitres · 0 pages imprimées · 24 notes"
+  tagline: "47 chapitres · 0 pages imprimées · 0 notes"
   actions:
     - text: Télécharger EPUB
       link: https://github.com/OpenShiaLib/faryad-dadkhahi-khutba-fadak/releases/latest/download/faryad-dadkhahi-khutba-fadak-fr.epub

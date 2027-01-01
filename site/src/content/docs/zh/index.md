@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "天园贵妇在法达克演讲中的伸冤呐喊(附法达克演讲原文与译文)"
-  tagline: "47 章 · 0 印刷页 · 24 注释"
+  tagline: "47 章 · 0 印刷页 · 0 注释"
   actions:
     - text: 下载 EPUB
       link: https://github.com/OpenShiaLib/faryad-dadkhahi-khutba-fadak/releases/latest/download/faryad-dadkhahi-khutba-fadak-zh.epub

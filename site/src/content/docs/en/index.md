@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "The Cry for Redress of the Lady of Paradise in the Sermon of Fadak (Together with the Text and Translation of the Sermon of Fadak)"
-  tagline: "47 chapters · 0 print pages · 24 footnotes"
+  tagline: "47 chapters · 0 print pages · 0 footnotes"
   actions:
     - text: Download EPUB
       link: https://github.com/OpenShiaLib/faryad-dadkhahi-khutba-fadak/releases/latest/download/faryad-dadkhahi-khutba-fadak-en.epub

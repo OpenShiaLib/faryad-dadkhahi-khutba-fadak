@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "بانویِ بہشت کی خطبۂ فدکیہ میں فریادِ دادخواہی (خطبۂ فدک کے متن و ترجمہ کے ساتھ)"
-  tagline: "47 فصل · 0 صفحاتِ چاپی · 24 پاورقی"
+  tagline: "47 فصل · 0 صفحاتِ چاپی · 0 پاورقی"
   actions:
     - text: ڈاؤن لوڈ EPUB
       link: https://github.com/OpenShiaLib/faryad-dadkhahi-khutba-fadak/releases/latest/download/faryad-dadkhahi-khutba-fadak-ur.epub
